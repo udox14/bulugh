@@ -11,7 +11,7 @@ _Diperbarui build.py, 2026-12-06 14:18 WIB_
 
 ## Status Proyek
 - **Fondasi repo**: selesai dibangun (2026-12-06) — sumber OpenITI (`bulugh-alfahl.txt`, `subul.txt`, `badr.txt`, `talkhis.txt`, `quran.json`), `data.json` (18 kitab, 108 bab, 1.568 hadits, 2.049 catatan al-Fahl), `subul-index.json` (1.354/1.568 = 86,4% terpeta otomatis), `tier.json` (A: 218, B: 596, C: 754), `jilid.json` (4 jilid), `alat.py`, `ambil.py`, `cari.py`, `cek_mutu.py`, `build.py`, `gabung_tokoh.py`, `template.html` & `style.css` (Biru Nilam + Emas Perunggu).
-- **Tahap saat ini**: Contoh kalibrasi awal (`buku.json`, `syarah/001/bab.json`, dan sampel lintas Tier A/B/C Bab 1 *Bab al-Miyah*) untuk ditinjau Udox sebelum `PANDUAN.md` dikunci.
+- **Tahap saat ini**: `PANDUAN.md` **DIKUNCI v1.0** (2026-12-06) setelah contoh kalibrasi (`buku.json`, `001/bab.json`, `h1` [A], `h11` [B], `h4` [C]) disetujui Udox. Siap eksekusi **Jilid 1** (Bab 0–27: `m0` + 529 hadits tersisa + 26 `bab.json`) dengan sub-agen paralel.
 
 ## Istilah Baku Fikih & Hadits
 - **Al-Qur'an**, **taubat**, **wudhu**, **thaharah**, **najis**, **mutanajjis**, **air mutlak**, **air musta'mal**, **qullatain** (dua qullah), **hadats** (kecil/besar), **junub**, **istinbath**, **wajhud-dilalah**, **takhshish**, **nasikh-mansukh**, **mutaba'ah**, **syahid**, **'illat**, **mursal**, **mauquf**, **marfu'**.
@@ -22,4 +22,4 @@ _Diperbarui build.py, 2026-12-06 14:18 WIB_
 - **Bab 1 (*Bab al-Miyah*)**: `h5` (*qullatain*) dinaikkan dari B → **A** karena menjadi poros utama khilaf 4 madzhab dalam batas air sedikit/banyak; `h13` (*uhillat lana maitatani wa damani*) dinaikkan dari C → **B** karena menjadi kaidah besar pengecualian bangkai & darah.
 
 ## Posisi Terakhir & Langkah Berikutnya
-- Menunggu persetujuan Udox atas gaya, struktur 4 madzhab, harakat Opsi B, dan tampilan HTML sampel Jilid 1 sebelum melanjutkan penuntasan Bab 1 dan jilid berikutnya.
+- Lanjutkan eksekusi **Jilid 1 · Ibadah I: Thaharah & Shalat** (Bab 0–27: `m0`, sisa Bab 1 `h2, h3, h5–h10, h12–h15`, lalu Bab 2–27) menggunakan alur `PROMPT-JILID.md`.

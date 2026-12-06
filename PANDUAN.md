@@ -1,6 +1,6 @@
 # PANDUAN Syarah *Bulughul Maram min Adillat al-Ahkam*
 
-> **Status: DRAF v0.9 (2026-12-06).** Menunggu tinjauan & penguncian oleh Udox setelah melihat contoh kalibrasi `buku.json`, `syarah/001/bab.json`, dan sampel Bab 1 (*Bab al-Miyah*). Setelah dikunci, ubah panduan ini hanya bila Udox minta.
+> **Status: DIKUNCI v1.0 (2026-12-06).** Contoh kalibrasi (`syarah/buku.json`, `syarah/001/bab.json`, `h1.json` [A], `h11.json` [B], `h4.json` [C]) disetujui Udox. Ubah panduan ini hanya bila Udox minta.
 
 ## 1. Tujuan & Sikap Ilmiah
 
@@ -133,7 +133,7 @@ Cakupan 4 jilid ada di `jilid.json`:
 - **Jilid 4**: Kitab Jinayat, Hudud, Jihad, Makanan, Sumpah, Peradilan, Pembebasan Budak, al-Jami' (Bab 79–107, 412 hadits)
 
 Alur orkestrasi:
-1. Orkestrator baca `PANDUAN.md`, `AGENTS.md`, `PROGRES.md`, dan acuan emas (`syarah/001/bab.json`, `syarah/001/h1.json`, `h3.json`, `h5.json`).
-2. **Tahap A**: satu sub-agen per bab menulis `syarah/NNN/bab.json` (lulus `cek_mutu.py N`).
+1. Orkestrator baca `PANDUAN.md`, `AGENTS.md`, `PROGRES.md`, dan acuan emas (`syarah/001/bab.json`, `syarah/001/h1.json` [A], `syarah/001/h11.json` [B], `syarah/001/h4.json` [C]).
+2. **Tahap A**: satu sub-agen per bab menulis `syarah/NNN/bab.json` (lulus `cek_mutu.py N`); untuk Jilid 1, kerjakan juga Muqaddimah Ibnu Hajar (`syarah/000/m0.json`, lulus `cek_mutu.py m0`).
 3. **Tahap B**: hadits dalam satu bab dibagi ke paket 4–6 hadits berurutan; sub-agen hanya menyentuh berkas hadits paketnya + `syarah/tokoh-tambahan/NNN-PAKET.json`.
 4. **Tahap C (orkestrator)**: `python3 gabung_tokoh.py` → `python3 cek_mutu.py N --lengkap` = 0 → `python3 build.py N` → audit acak minimal 5 hadits → perbarui `PROGRES.md` → commit & push.
