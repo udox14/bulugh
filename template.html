@@ -53,7 +53,7 @@
     <div class="progress"><span id="bar"></span></div>
   </header>
   <div class="wrap"><div id="view"></div></div>
-  <div class="foot">Bulughul Maram min Adillat al-Ahkam karya al-Hafizh Ibnu Hajar al-'Asqalani (w. 852 H). Matan, nomor cetak, dan catatan tahqiq-takhrij mengikuti edisi Dr. Mahir Yasin al-Fahl (Dar al-Qabas, Riyadh 1435 H) melalui korpus OpenITI. Kutipan syarah berbahasa Arab diambil terverifikasi dari Subul as-Salam (ash-Shan'ani), al-Badr at-Tamam (al-Maghribi), dan at-Talkhish al-Habir (Ibnu Hajar); ayat Al-Qur'an memakai rasm Utsmani. Peta pendapat 4 madzhab disajikan secara netral-deskriptif sebagai sarana belajar, bukan pengganti talaqqi kepada guru.</div>
+  <div class="foot">Bulughul Maram min Adillat al-Ahkam karya al-Hafizh Ibnu Hajar al-'Asqalani (w. 852 H). Kutipan syarah berbahasa Arab diambil terverifikasi dari Subul as-Salam (ash-Shan'ani), al-Badr at-Tamam (al-Maghribi), dan at-Talkhish al-Habir (Ibnu Hajar); ayat Al-Qur'an memakai rasm Utsmani. Peta pendapat 4 madzhab disajikan secara netral-deskriptif sebagai sarana belajar, bukan pengganti talaqqi kepada guru.</div>
 </div>
 
 <div class="dock">
@@ -63,24 +63,6 @@
     <button class="navbtn next" id="nextBtn" aria-label="Selanjutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg><span id="nextT"></span></button>
   </div>
 </div>
-
-<dialog id="fnDlg" class="fndlg" closedby="any" aria-labelledby="fnDlgTitle">
-  <div class="fndlg-in">
-    <div class="fndlg-head">
-      <div class="fndlg-meta">
-        <h1 id="fnDlgTitle">Catatan Tahqiq al-Fahl</h1>
-        <span id="fnDlgBadge"></span>
-      </div>
-      <form method="dialog">
-        <button type="submit" class="icon-btn" aria-label="Tutup catatan" autofocus>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-        </button>
-      </form>
-    </div>
-    <p class="fndlg-ar" id="fnDlgAr" lang="ar" dir="rtl"></p>
-    <p class="fnsrc">Catatan tahqiq &amp; takhrij Dr. Mahir Yasin al-Fahl.</p>
-  </div>
-</dialog>
 
 <dialog id="vzDlg" class="vzdlg" closedby="any" aria-label="Visual diperbesar">
   <div class="vzdlg-head"><span id="vzDlgT"></span><form method="dialog"><button type="submit" class="icon-btn" aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></div>
@@ -130,7 +112,7 @@ KITAB.forEach((k,ki)=>{
     b.u.forEach((u,ui)=>{
       const idx=UNITS.length;
       KEYIDX[u.id]=idx;
-      if(u.t==='h'){HNO[u.no]=idx;if(u.cno&&!(u.cno in HNO))HNO[u.cno]=idx;}
+      if(u.t==='h'){HNO[u.no]=idx;}
       UNITS.push({t:'u',bi,ui,ki,key:u.id});
     });
   });
@@ -230,7 +212,6 @@ toc.addEventListener('click',e=>{
 // ---------- helper render ----------
 const part=(cls,h,body)=>`<section class="part ${cls}"><h2 class="part-h">${h}</h2>${body}</section>`;
 const pr=(cls,h,body)=>body?part(cls,h,`<div class="prose">${body}</div>`):'';
-const notes=L=>`<div class="fnbox"><ol class="fnl" lang="ar">${L.map(n=>`<li id="fn${n.n}"><span class="n">${n.n}</span><div>${esc(n.h).replace(/\n/g,'<br>')}</div></li>`).join('')}</ol></div>`;
 
 function unitName(x){
   if(!x)return'';
@@ -286,14 +267,11 @@ function render(i,push){
         `<span class="b-deg ${d}" title="Derajat hadits">${esc(DEG[d]||d)}</span>`+
         (u.rw?`<span class="b-rw" lang="ar" title="Perawi sahabat">عن ${esc(u.rw)}</span>`:'')+
         (u.src||[]).map(s=>`<span class="b-attr" title="Mukharrij dalam matan Ibnu Hajar">${esc(s)}</span>`).join('')+
-        `<span>Cet. al-Fahl: no. ${esc(u.cno)}, hlm. ${u.pg}</span></div>`;
-    }else{
-      meta=`<div class="meta"><span>Cet. al-Fahl, hlm. ${u.pg}</span></div>`;
+        `</div>`;
     }
     const ey=isH?`${esc(k.id)} · Bab ${b.bn}${b.id?' ('+esc(b.id)+')':''} · Hadits ${u.no}`:'Muqaddimah Ibnu Hajar';
     const ttl=isH?(u.title?`Hadits ${u.no}: ${u.title}`:`Hadits ${u.no}`):'Muqaddimah Bulughul Maram';
-    const fnHtml=u.fn&&u.fn.length?notes(u.fn)+`<p class="fnsrc">Catatan tahqiq &amp; takhrij Dr. Mahir Yasin al-Fahl (cet. Dar al-Qabas 1435 H).</p>`:'';
-    const stBody=(u.st?`<div class="prose">${u.st}</div>`:'')+fnHtml;
+    const stBody=u.st?`<div class="prose">${u.st}</div>`:'';
 
     h=`<article class="page"><p class="eyebrow">${ey}</p>`+
       (isH?`<p class="ttl-ar" lang="ar">${esc(u.tar)}</p>`:'')+
@@ -307,27 +285,14 @@ function render(i,push){
       pr('p-is','Fawaid &amp; Fikih Praktis',u.is)+
       (u.nt?part('p-nt','Miskonsepsi &amp; Pelurusannya',`<div class="notes prose">${u.nt}</div>`):'')+
       (stBody?part('p-st','Status &amp; Takhrij Hadits',stBody):'')+
-      (!u.tr&&!u.ex?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Saat ini tersedia matan Ibnu Hajar beserta catatan tahqiq-takhrij al-Fahl.</div></div>`:'')+
+      (!u.tr&&!u.ex?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Saat ini tersedia matan Ibnu Hajar.</div></div>`:'')+
       `<p class="allhidden">Semua bagian sedang disembunyikan. Aktifkan salah satu pilihan "Tampilkan" di daftar isi.</p></article>`;
     crumb=isH?`<b>Bab ${b.bn}</b> · Hadits ${u.no}${u.title?' · '+esc(u.title):''}`:`<b>Muqaddimah Ibnu Hajar</b>`;
   }
 
   view.innerHTML=h;$('crumb').innerHTML=crumb;
-  // bind internal links, footnotes, tokoh popups, zoomable SVG
+  // bind internal links, tokoh popups, zoomable SVG
   view.querySelectorAll('a[data-key]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(KEYIDX[a.dataset.key]);}));
-  view.querySelectorAll('sup.fn').forEach(sup=>{
-    sup.style.cursor='pointer';
-    sup.addEventListener('click',()=>{
-      const n=sup.textContent.trim();
-      const li=$('fn'+n);
-      if(li&&!document.body.classList.contains('hide-st')){
-        li.scrollIntoView({behavior:'smooth',block:'center'});li.classList.add('flash');setTimeout(()=>li.classList.remove('flash'),1400);
-      }else if(x.t==='u'){
-        const u=BAB[x.bi].u[x.ui];const fn=(u.fn||[]).find(f=>String(f.n)===n);
-        if(fn){$('fnDlgTitle').textContent='Catatan al-Fahl ['+n+']';$('fnDlgAr').textContent=fn.h;$('fnDlg').showModal();}
-      }
-    });
-  });
   view.querySelectorAll('b.tkh').forEach(el=>el.addEventListener('click',()=>{
     const k=el.dataset.t,info=TOKOH[k];if(!info)return;
     $('tkDlgTitle').textContent=k;$('tkDlgW').textContent=info.w||'';$('tkDlgAr').textContent=info.ar||'';

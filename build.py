@@ -87,11 +87,8 @@ def merge(J):
                         errors.append(f'{name} {fk}: {"; ".join(e)}'); bad = True
             if bad:
                 continue
-            if S.get('mt'):
-                fn_o = re.findall(r'<sup\s+class="fn">\d+</sup>', u['mt'])
-                fn_n = re.findall(r'<sup\s+class="fn">\d+</sup>', S['mt'])
-                if fn_o != fn_n:
-                    errors.append(f'{name} mt: penanda catatan kaki berubah'); continue
+            if S.get('mt') and re.search(r'<sup\s+class="fn">\d+</sup>', S['mt']):
+                errors.append(f'{name} mt: masih mengandung penanda catatan kaki <sup class="fn">'); continue
             for fk, v in S.items():
                 if fk in ('id', 'catatan'):
                     continue
@@ -121,7 +118,7 @@ def js(o):
 def slim(b):
     b = copy.deepcopy(b)
     for u in b['u']:
-        for k in ('len', 'cab', 'tier'):
+        for k in ('len', 'cab', 'tier', 'fn', 'pg', 'cno'):
             u.pop(k, None)
     return b
 

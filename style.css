@@ -619,19 +619,11 @@ body.hide-nt .p-nt{display:none}
 .b-deg.df{background:var(--bad-soft);color:var(--bad)}
 .b-deg.mq,.b-deg.kh,.b-deg.tq{background:var(--gold-soft);color:var(--gold)}
 
-.fnbox{margin-top:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);padding:10px 14px}
-.fnl{list-style:none;margin:0;padding:0;direction:rtl;text-align:right;font-family:var(--f-ar);font-size:1.12em;line-height:1.85}
-.fnl li{display:flex;gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)}
-.fnl li:last-child{border-bottom:0}
-.fnl .n{flex:none;font-family:var(--f-ui);font-size:11.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);min-width:22px;height:22px;border-radius:50%;display:inline-grid;place-items:center;margin-top:4px}
-.fnl li.flash{background:var(--gold-soft);border-radius:6px}
-.fnsrc{font-family:var(--f-ui);font-size:12px;color:var(--ink-3);margin:8px 2px 0}
-
 /* Tabel Peta Pendapat Madzhab (.tbl.hk) */
 .tbl.hk table{min-width:620px}
 .tbl.hk th:first-child,.tbl.hk td:first-child{font-weight:700;width:15%;color:var(--accent)}
 .p-hk .part-h::after{content:" · perbandingan 4 madzhab (netral-deskriptif)";font-weight:500;color:var(--ink-3);font-size:.82em}
-.p-st .part-h::after{content:" · takhrij Ibnu Hajar & tahqiq al-Fahl";font-weight:500;color:var(--ink-3);font-size:.82em}
+.p-st .part-h::after{content:" · derajat & takhrij hadits";font-weight:500;color:var(--ink-3);font-size:.82em}
 
 /* Hirarki Kitab di TOC */
 .kit{border-bottom:1px solid var(--line)}

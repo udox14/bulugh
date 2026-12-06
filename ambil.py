@@ -3,7 +3,7 @@
 
   python3 ambil.py --daftar             -> daftar 17 kitab & 108 bab beserta status progres
   python3 ambil.py 1                    -> peta Bab 1: daftar hadits, tier terkunci, derajat, halaman Subulus Salam
-  python3 ambil.py h1                   -> matan, catatan kaki al-Fahl, tier, dan info Subul hadits h1
+  python3 ambil.py h1                   -> matan, tier, dan info Subul hadits h1
   python3 ambil.py h1 --subul           -> tampilkan syarah Subulus Salam untuk hadits h1 (dari subul-index.json)
   python3 ambil.py h1 --html            -> tampilkan HTML mentah matan (bila menyusun harakat Opsi B di field mt)
   python3 ambil.py m0                   -> tampilkan Muqaddimah Ibnu Hajar
@@ -69,7 +69,7 @@ def show_bab(bn):
         sub_s = f"Subul {info['pg']} (L{info['a']}..{info['b']}, {info['chars']}ch)" if info else 'Subul: cari manual'
         cab = ' [cabang]' if u.get('cab') else ''
         deg = u.get('deg', '-')
-        print(f" {st} {uid:5s} (cno:{u['cno']:7s}) [T:{t}] [{deg:2s}] L={u['len']:3d} hlm.{u['pg']:<3d} | {sub_s}{cab}")
+        print(f" {st} {uid:5s} [T:{t}] [{deg:2s}] L={u['len']:3d} | {sub_s}{cab}")
         print(f"       {u['tar']}")
     if b['bn'] > 0:
         print(f"\nRingkasan tier Bab {bn}: A={tc['A']}, B={tc['B']}, C={tc['C']}")
@@ -82,16 +82,12 @@ def show_unit(uid, show_subul=False, show_html=False):
     b, u = U[uid]
     k = alat.kitab()[b['kn']]
     t = alat.tier_of(uid) if u['t'] == 'h' else 'M'
-    print(f"=== {uid} (cet. al-Fahl: {u['cno']}, hlm. {u['pg']}) · Bab {b['bn']} ({b['ar']}) · {k['id']} ===")
+    print(f"=== {uid} · Bab {b['bn']} ({b['ar']}) · {k['id']} ===")
     if u['t'] == 'h':
         print(f"Tier terkunci: {t} · Derajat awal: {u['deg']} ({alat.DERAJAT.get(u['deg'], u['deg'])}) · Cabang: {u.get('cab', False)} · L={u['len']}")
         print(f"Perawi (tebakan): {u.get('rw', '-')} · Mukharrij: {', '.join(u.get('src') or []) or '-'}")
     print('\n--- MATAN ---')
     print(u['mt'] if show_html else alat.plain(u['mt']))
-    if u.get('fn'):
-        print('\n--- CATATAN KAKI AL-FAHL (takhrij & tahqiq) ---')
-        for fn in u['fn']:
-            print(f"[{fn['n']}] {fn['h']}")
     si = alat.subul_index().get(uid)
     if si:
         print(f"\n--- PETA SUBULUS SALAM: hlm. {si['pg']}–{si['pg_end']} (baris {si['a']}..{si['b']}, {si['chars']} ch) ---")

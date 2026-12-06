@@ -2,7 +2,7 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 22:13 WIB_
+_Diperbarui build.py, 2026-12-06 22:30 WIB_
 
 - Hadits berterjemah: **1568 / 1568** · bersyarah: **1568** (Tier A: 219, B: 596, C: 753)
 - `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012, B013, B014, B015, B016, B017, B018, B019, B020, B021, B022, B023, B024, B025, B026, B027, B028, B029, B030, B031, B032, B033, B034, B035, B036, B037, B038, B039, B040, B041, B042, B043, B044, B045, B046, B047, B048, B049, B050, B051, B052, B053, B054, B055, B056, B057, B058, B059, B060, B061, B062, B063, B064, B065, B066, B067, B068, B069, B070, B071, B072, B073, B074, B075, B076, B077, B078, B079, B080, B081, B082, B083, B084, B085, B086, B087, B088, B089, B090, B091, B092, B093, B094, B095, B096, B097, B098, B099, B100, B101, B102, B103, B104, B105, B106, B107
@@ -10,7 +10,7 @@ _Diperbarui build.py, 2026-12-06 22:13 WIB_
 <!-- OTOMATIS:SELESAI -->
 
 ## Status Proyek
-- **Fondasi repo**: selesai dibangun (2026-12-06) — sumber OpenITI (`bulugh-alfahl.txt`, `subul.txt`, `badr.txt`, `talkhis.txt`, `quran.json`), `data.json` (18 kitab, 108 bab, 1.568 hadits, 2.049 catatan al-Fahl), `subul-index.json` (1.354/1.568 = 86,4% terpeta otomatis), `tier.json` (A: 218, B: 596, C: 754), `jilid.json` (4 jilid), `alat.py`, `ambil.py`, `cari.py`, `cek_mutu.py`, `build.py`, `gabung_tokoh.py`, `template.html` & `style.css` (Biru Nilam + Emas Perunggu).
+- **Fondasi repo**: selesai dibangun (2026-12-06) — sumber OpenITI domain publik (`subul.txt`, `badr.txt`, `talkhis.txt`, `quran.json`), `data.json` (18 kitab, 108 bab, 1.568 hadits matan Ibnu Hajar — catatan kaki al-Fahl & `bulugh-alfahl.txt` telah dihapus demi kepatuhan hak cipta), `subul-index.json` (1.354/1.568 = 86,4% terpeta otomatis), `tier.json` (A: 218, B: 596, C: 754), `jilid.json` (4 jilid), `alat.py`, `ambil.py`, `cari.py`, `cek_mutu.py`, `build.py`, `gabung_tokoh.py`, `template.html` & `style.css` (Biru Nilam + Emas Perunggu).
 - **Tahap saat ini**: `PANDUAN.md` **DIKUNCI v1.0** (2026-12-06). **PROYEK TUNTAS 100%** — seluruh **4 jilid** (18 kitab, 108/108 `bab.json`, `m0`, 1.568/1.568 hadits [A: 219, B: 596, C: 753], 1.132 tokoh di `syarah/tokoh.json`) telah digabungkan ke `main`, lulus verifikasi penuh `TOTAL ISSUES: 0`, dan dibangun ke `dist/Bulughul-Maram-{1,2,3,4}.html`.
 
 ## Istilah Baku Fikih & Hadits
@@ -50,3 +50,6 @@ _Diperbarui build.py, 2026-12-06 22:13 WIB_
   - Seluruh branch (`origin/jilid-2` dan `origin/jilid-4` bersama Jilid 1 & Jilid 3 yang telah berada di `main`) digabung ke `main`; `syarah/tokoh.json` disatukan secara union terurut alfabet (**1.132 tokoh**).
   - Gerbang mutu: `cek_mutu.py buku`, `cek_mutu.py m0`, dan `cek_mutu.py 0..107 --lengkap` seluruh 108 bab lulus **`TOTAL ISSUES: 0`**.
   - Build penuh `python3 build.py`: bersih tanpa GALAT; seluruh 4 berkas `dist/Bulughul-Maram-{1,2,3,4}.html` (< 10 MB masing-masing) terbarui sekaligus (**1.568/1.568 hadits + `m0` + 108/108 `bab.json`**).
+- **Pembersihan Hak Cipta Catatan Kaki al-Fahl (Opsi B, 2026-12-06)**:
+  - Menghapus `sumber/bulugh-alfahl.txt` serta seluruh **2.049 catatan kaki Arab (`fn`)**, `pg`, `cno`, dan penanda `<sup class="fn">` dari `data.json`, seluruh 1.568 berkas hadits `syarah/*/*.json`, `template.html`, `style.css`, `syarah/buku.json`, dan seluruh `dist/Bulughul-Maram-{1,2,3,4}.html`.
+  - Parafrase ilmiah dengan atribusi di bagian `st` dipertahankan utuh; seluruh 4 HTML dibangun ulang bersih tanpa GALAT dan ukuran berkas makin ringan.

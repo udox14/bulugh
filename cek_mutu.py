@@ -199,11 +199,9 @@ def check_mt(mt_new, u_orig, issues, prefix):
     s_new = alat.strip_diac_strict(mt_new)
     if s_orig != s_new:
         issues.append(f'{prefix} [MATAN] perubahan huruf/tanda baca pada mt (Opsi B hanya boleh menambah harakat)')
-    # 2. Penanda <sup class="fn">n</sup> harus persis sama
-    fn_orig = re.findall(r'<sup\s+class="fn">\d+</sup>', u_orig['mt'])
-    fn_new = re.findall(r'<sup\s+class="fn">\d+</sup>', mt_new)
-    if fn_orig != fn_new:
-        issues.append(f'{prefix} [MATAN] penanda <sup class="fn"> berubah ({len(fn_orig)} vs {len(fn_new)})')
+    # 2. Pastikan tidak ada penanda catatan kaki <sup class="fn"> tersisa
+    if re.search(r'<sup\s+class="fn">\d+</sup>', mt_new):
+        issues.append(f'{prefix} [MATAN] masih terdapat penanda catatan kaki <sup class="fn">')
     # 3. Harakat Opsi B: harus ada harakat pada teks (terutama sabda Nabi)
     diac_cnt = len(alat.DIAC.findall(mt_new))
     if diac_cnt < 10:
