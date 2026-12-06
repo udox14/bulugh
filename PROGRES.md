@@ -2,11 +2,11 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 17:10 WIB_
+_Diperbarui build.py, 2026-12-06 17:25 WIB_
 
-- Hadits berterjemah: **443 / 1568** · bersyarah: **443** (Tier A: 57, B: 147, C: 239)
+- Hadits berterjemah: **483 / 1568** · bersyarah: **483** (Tier A: 62, B: 163, C: 258)
 - `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012, B013, B014, B015, B016, B017, B018, B019, B020, B021, B022, B023, B024, B025, B026, B027
-- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13, B016: 16, B017: 63, B018: 20, B019: 47, B020: 32, B021: 16
+- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13, B016: 16, B017: 63, B018: 20, B019: 47, B020: 32, B021: 16, B022: 30, B023: 10
 <!-- OTOMATIS:SELESAI -->
 
 ## Status Proyek
@@ -23,5 +23,5 @@ _Diperbarui build.py, 2026-12-06 17:10 WIB_
 
 ## Posisi Terakhir & Langkah Berikutnya
 - **Muqaddimah + Kitab Thaharah TUNTAS 100% (2026-12-06)**: Bab 0 (`m0`) dan Bab 1–10 (`h1–h150`) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`).
-- **Kitab Shalat — Gelombang 3A–5B tuntas (2026-12-06)**: Bab 11–21 (`h151–h443`) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 5,81 MB; total 443/532 hadits + `m0` + seluruh 28 `bab.json`).
-- Lanjutkan **Gelombang 6A**: Bab 22 (`h444–h473`, 30 hadits) + Bab 23 (`h474–h483`, 10 hadits), lalu gelombang final Bab 24–27 (`h484–h532`, 49 hadits).
+- **Kitab Shalat — Gelombang 3A–6A tuntas (2026-12-06)**: Bab 11–23 (`h151–h483`) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 6,27 MB; total 483/532 hadits + `m0` + seluruh 28 `bab.json`, 422 tokoh).
+- Lanjutkan **Gelombang 6B (Final Jilid 1)**: Bab 24 (`h484–h500`, 17 hadits), Bab 25 (`h501–h511`, 11 hadits), Bab 26 (`h512–h522`, 11 hadits), dan Bab 27 (`h523–h532`, 10 hadits) — total 49 hadits terakhir.
