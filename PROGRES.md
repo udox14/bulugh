@@ -2,11 +2,11 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 19:00 WIB_
+_Diperbarui build.py, 2026-12-06 19:17 WIB_
 
-- Hadits berterjemah: **579 / 1568** · bersyarah: **579** (Tier A: 81, B: 192, C: 306)
+- Hadits berterjemah: **633 / 1568** · bersyarah: **633** (Tier A: 91, B: 213, C: 329)
 - `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012, B013, B014, B015, B016, B017, B018, B019, B020, B021, B022, B023, B024, B025, B026, B027, B079, B080, B081, B082, B083, B084, B085, B086, B087, B088, B089, B090, B091, B092, B093, B094, B095, B096, B097, B098, B099, B100, B101, B102, B103, B104, B105, B106, B107
-- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13, B016: 16, B017: 63, B018: 20, B019: 47, B020: 32, B021: 16, B022: 30, B023: 10, B024: 17, B025: 11, B026: 11, B027: 10, B079: 19, B080: 13, B081: 2, B082: 6, B083: 7
+- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13, B016: 16, B017: 63, B018: 20, B019: 47, B020: 32, B021: 16, B022: 30, B023: 10, B024: 17, B025: 11, B026: 11, B027: 10, B079: 19, B080: 13, B081: 2, B082: 6, B083: 7, B084: 18, B085: 5, B086: 13, B087: 12, B088: 6
 <!-- OTOMATIS:SELESAI -->
 
 ## Status Proyek
@@ -29,5 +29,6 @@ _Diperbarui build.py, 2026-12-06 19:00 WIB_
   - **Gerbang Mutu & Build**: `cek_mutu.py buku`, `cek_mutu.py m0`, dan `cek_mutu.py 0..27 --lengkap` seluruhnya **`TOTAL ISSUES: 0`**; `build.py` bersih tanpa GALAT (`dist/Bulughul-Maram-1.html`, **6,79 MB**; 532/532 hadits [A: 69, B: 173, C: 290] + `m0` + 28/28 `bab.json` + **454 tokoh** di `syarah/tokoh.json`).
 - **Jilid 4 (branch `jilid-4`, berjalan paralel)**:
   - **Seluruh `bab.json` Bab 79–107**: **29 / 29 selesai** (`cek_mutu.py 79..107` seluruhnya `TOTAL ISSUES: 0`).
-  - **Gelombang 1 — K10 Kitab Jinayat (Bab 79–83)**: `h1157–h1203` (**47/47 hadits tuntas**, `cek_mutu.py 79..83 --lengkap` seluruhnya `TOTAL ISSUES: 0`; `dist/Bulughul-Maram-4.html` 1,70 MB; **546 tokoh** di `syarah/tokoh.json`).
-- **Langkah Berikutnya (Jilid 4)**: Gelombang 2 — K11 Kitab Hudud (Bab 84–88, `h1204–h1257`, 54 hadits).
+  - **Gelombang 1 — K10 Kitab Jinayat (Bab 79–83)**: `h1157–h1203` (**47/47 hadits tuntas**, `cek_mutu.py 79..83 --lengkap` seluruhnya `TOTAL ISSUES: 0`).
+  - **Gelombang 2 — K11 Kitab Hudud (Bab 84–88)**: `h1204–h1257` (**54/54 hadits tuntas**, `cek_mutu.py 84..88 --lengkap` seluruhnya `TOTAL ISSUES: 0`; total Jilid 4: **101/412 hadits**; `dist/Bulughul-Maram-4.html` 2,41 MB; **558 tokoh** di `syarah/tokoh.json`).
+- **Langkah Berikutnya (Jilid 4)**: Gelombang 3 — K12 Kitab Jihad (Bab 89–91, `h1258–h1318`, 61 hadits).
