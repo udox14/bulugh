@@ -1,0 +1,4 @@
+{
+  "catatan": "Koreksi salah ketik nyata pada sumber/bulugh-alfahl.txt yang mengubah makna. Tiap entri: {no, cari, ganti, alasan}. Setelah mengedit, jalankan python3 sumber/parse.py.",
+  "ganti": []
+}

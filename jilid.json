@@ -1,0 +1,38 @@
+[
+  {
+    "nama": "Jilid 1 · Ibadah I: Thaharah & Shalat",
+    "file": "Bulughul-Maram-1.html",
+    "kitab_dari": 0,
+    "kitab_sampai": 2,
+    "dari": 0,
+    "sampai": 27,
+    "hadits": 532
+  },
+  {
+    "nama": "Jilid 2 · Ibadah II: Jenazah, Zakat, Puasa & Haji",
+    "file": "Bulughul-Maram-2.html",
+    "kitab_dari": 3,
+    "kitab_sampai": 6,
+    "dari": 28,
+    "sampai": 41,
+    "hadits": 247
+  },
+  {
+    "nama": "Jilid 3 · Muamalah, Nikah & Talak",
+    "file": "Bulughul-Maram-3.html",
+    "kitab_dari": 7,
+    "kitab_sampai": 9,
+    "dari": 42,
+    "sampai": 78,
+    "hadits": 377
+  },
+  {
+    "nama": "Jilid 4 · Jinayat, Hudud, Jihad, Qadha & al-Jami'",
+    "file": "Bulughul-Maram-4.html",
+    "kitab_dari": 10,
+    "kitab_sampai": 17,
+    "dari": 79,
+    "sampai": 107,
+    "hadits": 412
+  }
+]
