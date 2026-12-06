@@ -2,7 +2,7 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 22:42 WIB_
+_Diperbarui build.py, 2026-12-06 23:41 WIB_
 
 - Hadits berterjemah: **1568 / 1568** · bersyarah: **1568** (Tier A: 219, B: 596, C: 753)
 - `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012, B013, B014, B015, B016, B017, B018, B019, B020, B021, B022, B023, B024, B025, B026, B027, B028, B029, B030, B031, B032, B033, B034, B035, B036, B037, B038, B039, B040, B041, B042, B043, B044, B045, B046, B047, B048, B049, B050, B051, B052, B053, B054, B055, B056, B057, B058, B059, B060, B061, B062, B063, B064, B065, B066, B067, B068, B069, B070, B071, B072, B073, B074, B075, B076, B077, B078, B079, B080, B081, B082, B083, B084, B085, B086, B087, B088, B089, B090, B091, B092, B093, B094, B095, B096, B097, B098, B099, B100, B101, B102, B103, B104, B105, B106, B107
@@ -53,3 +53,12 @@ _Diperbarui build.py, 2026-12-06 22:42 WIB_
 - **Pembersihan Hak Cipta Catatan Kaki al-Fahl (Opsi B, 2026-12-06)**:
   - Menghapus `sumber/bulugh-alfahl.txt` serta seluruh **2.049 catatan kaki Arab (`fn`)**, `pg`, `cno`, dan penanda `<sup class="fn">` dari `data.json`, seluruh 1.568 berkas hadits `syarah/*/*.json`, `template.html`, `style.css`, `syarah/buku.json`, dan seluruh `dist/Bulughul-Maram-{1,2,3,4}.html`.
   - Parafrase ilmiah dengan atribusi di bagian `st` dipertahankan utuh; seluruh 4 HTML dibangun ulang bersih tanpa GALAT dan ukuran berkas makin ringan.
+
+## Audit SVG & Tabel (2026-12-06)
+- **Audit render nyata**: seluruh SVG dirender di Chromium dengan font asli (Figtree + Scheherazade New) lalu dicek otomatis (teks luber/tumpuk/keluar, garis menembus teks) dan ditinjau visual satu per satu. Awal: **101 / 114 SVG bermasalah** → akhir: **0 bermasalah berarti** (7 sisa hanya selisih 1–3 px di tepi elips).
+- **Perbaikan massal (110 SVG)**: kotak judul Arab ditata ulang (harakat tidak lagi menabrak subjudul/tepi), wadah elips/kotak dilebarkan, letter-spacing teks kecil dirapikan, dan **kode internal `H123` di dalam gambar diganti `No. 123`**. CSS: teks SVG tanpa kelas kini memakai font UI (sebelumnya jatuh ke serif).
+- **Digambar ulang total (6)**: Bab 11 waktu shalat (jam 24 jam melingkar `siklus`), Bab 36 tangga hukum haji, Bab 73 ila'–zhihar + tangga kafarat, Bab 90 jembatan jizyah–hudnah, no. 863 alur pailit, no. 866 timbangan hajr.
+- **Perbaikan lokal**: Bab 20, 21, 23, 27, 28, 30, 31, 37, 41, 44, 77, 81, 82, 89, 92, 95, 97, 101, 102, 104 (teks dipadatkan, alas timbangan melayang dibuang, perisai Bab 82 diperbesar, dll.).
+- **SVG baru (10)**: no. 599 (tangga nisab unta + spektrum nisab kambing), no. 600 (matriks zakat sapi), no. 605 (timbangan nisab emas–perak), no. 614 (cermin 10%/5%), no. 944 (aliran faraidh), no. 675 (tangga kaffarah jimak Ramadhan), no. 10 (tujuh basuhan jilatan anjing), serta peta Bab 63 (wadi'ah) dan Bab 72 (rujuk) yang sebelumnya kosong. Total SVG kini **124**.
+- **Tabel**: struktur `mf` (1.569) & `hk` (805) diaudit — header, jumlah kolom, sel kosong, `mfn` semuanya sesuai; 5 header `hk` tak baku (no. 371, 791, 792, 1201, 1317) diseragamkan.
+- Gerbang mutu: `cek_mutu.py buku`, `m0`, dan `0..107 --lengkap` → **TOTAL ISSUES: 0**; build 4 jilid tanpa GALAT.
