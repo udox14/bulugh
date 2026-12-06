@@ -39,6 +39,11 @@
   "w": "112 H",
   "ket": "Tabi'in dari Kufah, putra Wa'il bin Hujr; para ahli hadits menilai ia tidak mendengar langsung hadits dari ayahnya karena masih sangat kecil saat ayahnya wafat"
  },
+ "'Abdul Lathif al-Baghdadi": {
+  "ar": "عبد اللطيف البغدادي",
+  "w": "629 H",
+  "ket": "Ulama ahli hadits, bahasa Arab, dan kedokteran terkemuka asal Baghdad; ulasannya tentang hikmah menjaga keseimbangan jasmani dan rohani dikutip ash-Shan'ani dalam Subul as-Salam."
+ },
  "'Abdul Malik bin Abi Sulaiman": {
   "ar": "عَبْدُ الْمَلِكِ بْنُ أَبِي سُلَيْمَانَ الْعَرْزَمِيُّ",
   "w": "w. 145 H",
@@ -684,6 +689,16 @@
   "w": "abad ke-2 H",
   "ket": "al-'Ala' bin Zuhair bin 'Abdillah al-Azdi al-Kufi, perawi hadits asal Kufah yang dinilai tsiqah oleh Yahya bin Ma'in namun dikritik Ibnu Hibban karena meriwayatkan lafaz-lafaz yang menyelisihi para perawi kuat."
  },
+ "al-'Ijli": {
+  "ar": "أَبُو الْحَسَنِ أَحْمَدُ بْنُ عَبْدِ اللَّهِ الْعِجْلِيُّ",
+  "w": "w. 261 H",
+  "ket": "Imam ahli hadits dan kritikus perawi (jarh wa ta'dil) asal Kufah yang bermukim di Tripoli; penyusun kitab Ma'rifat ats-Tsiqat yang banyak menjadi rujukan penilaian perawi."
+ },
+ "al-'Iraqi": {
+  "ar": "زَيْنُ الدِّينِ عَبْدُ الرَّحِيمِ بْنُ الْحُسَيْنِ الْعِرَاقِيُّ",
+  "w": "w. 806 H",
+  "ket": "Al-Hafizh Zainuddin al-'Iraqi, guru besar hadits di Mesir dan guru utama Ibnu Hajar al-'Asqalani; penulis Alfiyah al-'Iraqi dalam ilmu hadits dan al-Mughni 'an Haml al-Asfar (takhrij hadits Ihya' 'Ulumiddin)."
+ },
  "al-'Irbadh bin Sariyah": {
   "ar": "العِرْبَاضُ بْنُ سَارِيَةَ السُّلَمِيُّ",
   "w": "w. 75 H",
@@ -779,6 +794,11 @@
   "w": "194–256 H",
   "ket": "Muhammad bin Isma'il al-Bukhari, Amirul Mukminin fil-Hadits, penyusun al-Jami' ash-Shahih (Shahih al-Bukhari) yang disepakati ulama sebagai kitab paling shahih setelah Al-Qur'an."
  },
+ "al-Bulqini": {
+  "ar": "سِرَاجُ الدِّينِ عُمَرُ بْنُ رَسْلَانَ الْبُلْقِينِيُّ",
+  "w": "w. 805 H",
+  "ket": "Ulama besar madzhab Syafi'i dan ahli hadits di Mesir, guru utama Ibnu Hajar al-'Asqalani dalam bidang fikih dan hadits; dikenal tajam dalam merumuskan kaidah serta batasan hukum fikih."
+ },
  "al-Fairuzabadi": {
   "ar": "مَجْدُ الدِّينِ الفَيْرُوزَآبَادِيُّ",
   "w": "w. 817 H",
@@ -838,6 +858,11 @@
   "ar": "الحارث الأعور",
   "w": "65 H",
   "ket": "Al-Harits bin 'Abdillah al-A'war al-Hamdani al-Kufi, murid sahabat Ali bin Abi Thalib yang dinilai dha'if oleh mayoritas ahli hadits."
+ },
+ "al-Harits al-Muhasibi": {
+  "ar": "أَبُو عَبْدِ اللَّهِ الْحَارِثُ بْنُ أَسَدٍ الْمُحَاسِبِيُّ",
+  "w": "w. 243 H",
+  "ket": "Ulama sufi, ahli akhlak, dan penulis kitab-kitab tazkiyatun-nafs terkemuka dari Bashrah yang menetap di Baghdad; penulis kitab ar-Ri'ayah li Huquqillah."
  },
  "al-Harits bin Hathib": {
   "ar": "الْحَارِثُ بْنُ حَاطِبٍ الْجُمَحِيُّ",
@@ -903,6 +928,11 @@
   "ar": "الْخَلِيلُ بْنُ مُرَّةَ الضُّبَعِيُّ",
   "w": "abad ke-2 H",
   "ket": "Abu Muhammad al-Khalil bin Murrah adh-Dhuba'i al-Bashri, perawi hadits yang dinilai munkarul hadits oleh al-Bukhari dan dilemahkan oleh jumhur kritikus hadits."
+ },
+ "al-Khara'ithi": {
+  "ar": "أَبُو بَكْرٍ مُحَمَّدُ بْنُ جَعْفَرٍ الْخَرَائِطِيُّ",
+  "w": "w. 327 H",
+  "ket": "Ulama hadits dari Samarra yang banyak menghimpun riwayat tentang adab dan budi pekerti, penulis kitab masyhur Makarim al-Akhlaq wa Ma'aliha."
  },
  "al-Khathib al-Baghdadi": {
   "ar": "الْخَطِيبُ الْبَغْدَادِيُّ",
@@ -1008,6 +1038,11 @@
   "ar": "أَبُو إِبْرَاهِيمَ الْمُزَنِيُّ",
   "w": "175–264 H",
   "ket": "Isma'il bin Yahya al-Muzani al-Mishri, murid senior Imam Syafi'i yang paling terkemuka di Mesir dan penyusun Mukhtashar al-Muzani yang menjadi induk kitab-kitab fikih Syafi'iyyah."
+ },
+ "al-Qadhi Husain": {
+  "ar": "الْقَاضِي حُسَيْنُ بْنُ مُحَمَّدٍ الْمَرْوَرُّوذِيُّ",
+  "w": "w. 462 H",
+  "ket": "Imam besar madzhab Syafi'i dari Khurasan (Marwarrudz), tokoh penting dalam pembukuan kaidah-kaidah fikih Syafi'i dan penyusun kitab at-Ta'liqah."
  },
  "al-Qusyairi": {
   "ar": "أَبُو الْقَاسِمِ الْقُشَيْرِيُّ",
@@ -1308,6 +1343,11 @@
   "ar": "عَامِرُ بْنُ شَرَاحِيلَ الشَّعْبِيُّ",
   "w": "19–103/105 H",
   "ket": "Abu 'Amr 'Amir bin Syarahil asy-Sya'bi al-Hamdani al-Kufi, tabi'in senior, ahli hadits, dan faqih besar penduduk Kufah yang pernah berjumpa ratusan sahabat Nabi ﷺ."
+ },
+ "asy-Syarif al-Jurjani": {
+  "ar": "الشَّرِيفُ عَلِيُّ بْنُ مُحَمَّدٍ الْجُرْجَانِيُّ",
+  "w": "w. 816 H",
+  "ket": "Ulama besar ahli bahasa, kalam, ushul, dan fikih bermadzhab Hanafi asal Jurjan; penulis kitab kamus istilah terkenal at-Ta'rifat yang sering dirujuk para pensyarah hadits."
  },
  "asy-Syathibi": {
   "ar": "أبو إسحاق إبراهيم بن موسى الشاطبي",
@@ -1844,6 +1884,11 @@
   "w": "w. 633 H",
   "ket": "Ulama hadits dan bahasa asal Andalusia yang menetap di Mesir; banyak menulis karya tentang hadits dan sirah serta dikenal menelaah keshahihan riwayat gugurnya 'Ammar bin Yasir."
  },
+ "Ibnu Furak": {
+  "ar": "أَبُو بَكْرٍ مُحَمَّدُ بْنُ الْحَسَنِ بْنِ فُورَكَ",
+  "w": "w. 406 H",
+  "ket": "Ulama ahli ushul, kalam, dan syarah makna hadits dari Isfahan yang mengajar di Naisabur; penulis Musykil al-Hadits wa Bayanuhu."
+ },
  "Ibnu Hajar al-'Asqalani": {
   "ar": "الْحَافِظُ ابْنُ حَجَرٍ الْعَسْقَلَانِيُّ",
   "w": "773–852 H",
@@ -1938,6 +1983,11 @@
   "ar": "ابْنُ سَعْدٍ البَغْدَادِيُّ",
   "w": "168–230 H",
   "ket": "Abu 'Abdillah Muhammad bin Sa'd bin Mani' al-Hasyimi al-Baghdadi, ahli sejarah, sirah, dan perawi hadits terkemuka serta sekretaris al-Waqidi. Karyanya ath-Thabaqat al-Kubra menjadi rujukan utama biografi sahabat dan tabi'in."
+ },
+ "Ibnu Syahin": {
+  "ar": "أَبُو حَفْصٍ عُمَرُ بْنُ أَحْمَدَ بْنِ شَاهِينَ",
+  "w": "w. 385 H",
+  "ket": "Hafizh dan penulis produktif dari Baghdad dalam bidang hadits, tafsir, dan biografi perawi; di antara karyanya adalah at-Targhib fi Fadha'il al-A'mal dan Nasikh al-Hadits wa Mansukhuhu."
  },
  "Ibnu Taimiyah": {
   "ar": "شَيْخُ الإِسْلَامِ ابْنُ تَيْمِيَّةَ",
@@ -2388,6 +2438,11 @@
   "ar": "مُجَزِّزٌ الْمُدْلِجِيُّ",
   "w": "w. abad 1 H",
   "ket": "Mujazziz bin al-A'war bin Ja'dah al-Mudliji al-Kinani radhiyallahu 'anhu, sahabat dari Bani Mudlij yang sangat tersohor kemahirannya dalam ilmu qiyafah (mengenali pertalian nasab lewat kemiripan fisik). Kesaksiannya atas kemiripan telapak kaki Zaid bin Haritsah dan Usamah bin Zaid membuat Rasulullah ﷺ sangat gembira dan menjadi dalil pokok keabsahan qiyafah."
+ },
+ "Muqatil bin Hayyan": {
+  "ar": "مُقَاتِلُ بْنُ حَيَّانَ النَّبَطِيُّ",
+  "w": "w. sekitar 150 H",
+  "ket": "Ulama tafsir dan perawi hadits yang shalih serta tsiqah dari Khurasan (Balkh); riwayat tafsirnya kerap dikutip Ibnu Abi Hatim dan para mufasir klasik, dan berbeda dari Muqatil bin Sulaiman."
  },
  "Musa bin 'Uqbah": {
   "ar": "مُوسَى بْنُ عُقْبَةَ الْأَسَدِيُّ",
@@ -3163,6 +3218,11 @@
   "ar": "زَيْنَبُ بِنْتُ جَحْشٍ",
   "w": "w. 20 H",
   "ket": "Ummul Mukminin Zainab binti Jahsy al-Asadiyyah radhiyallahu 'anha, istri Rasulullah ﷺ dan sepupu beliau, saudari Hamnah binti Jahsy dan Ummu Habibah binti Jahsy. Dikenal sangat dermawan dan rajin bersedekah dari hasil kerajinan tangannya."
+ },
+ "Zainuddin al-'Iraqi": {
+  "ar": "زَيْنُ الدِّينِ عَبْدُ الرَّحِيمِ بْنُ الْحُسَيْنِ الْعِرَاقِيُّ",
+  "w": "w. 806 H",
+  "ket": "Al-Hafizh besar ahli hadits di Mesir, guru utama Ibnu Hajar al-'Asqalani dalam ilmu musthalah hadits, penyusun Alfiyah al-'Iraqi dan penyempurna takhrij hadits-hadits Ihya' 'Ulumiddin."
  },
  "Ziyad bin al-Harits": {
   "ar": "زِيَادُ بْنُ الحَارِثِ الصُّدَائِيُّ",
