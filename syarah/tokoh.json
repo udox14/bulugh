@@ -29,6 +29,11 @@
   "w": "w. 186 H",
   "ket": "Abu Muhammad Abdul 'Aziz bin Muhammad ad-Darawardi al-Madani, perawi hadits Madinah yang jujur (shaduq), tetapi sering keliru bila meriwayatkan dari kitab orang lain."
  },
+ "'Abdul 'Aziz bin 'Abdirrahman al-Balisi": {
+  "ar": "عَبْدُ الْعَزِيزِ بْنُ عَبْدِ الرَّحْمَٰنِ الْبَالِسِيُّ",
+  "w": "w. akhir abad 2 H",
+  "ket": "Abu al-Ashbagh 'Abdul 'Aziz bin 'Abdirrahman al-Balisi al-Qurasyi, perawi hadits yang dinilai sangat lemah dan ditinggalkan riwayatnya (halik/matruk) oleh para kritikus hadits seperti Ibnu 'Adi dalam al-Kamil, khususnya ketika membawakan riwayat-riwayat munkar dari Khushaif al-Jazari."
+ },
  "'Abdul Ghani al-Maqdisi": {
   "ar": "عَبْدُ الْغَنِيِّ الْمَقْدِسِيُّ",
   "w": "541–600 H",
@@ -73,6 +78,11 @@
   "ar": "عَبْدُ الْوَهَّابِ بْنُ عَبْدِ الْمَجِيدِ الثَّقَفِيُّ",
   "w": "108–194 H",
   "ket": "Abu Muhammad 'Abdul Wahhab bin 'Abdil Majid ats-Tsaqafi al-Bashri, perawi hadits terpercaya (tsiqah) dari kalangan ulama Bashrah yang sempat mengalami perubahan hafalan pada penghujung usianya. Ia dikenal menyendiri dalam menyambungkan sanad hadits 'tidak ada hak bagi akar yang zalim' dari Hisyam bin 'Urwah hingga Sa'id bin Zaid."
+ },
+ "'Abdul Wahhab bin 'Atha'": {
+  "ar": "عَبْدُ الْوَهَّابِ بْنُ عَطَاءٍ الْخَفَّافُ",
+  "w": "w. 204 H",
+  "ket": "Abu Nashr 'Abdul Wahhab bin 'Atha' al-'Ijli al-Khaffaf al-Bashri, perawi hadits jujur (shaduq) yang menetap di Baghdad dan dikenal luas meriwayatkan dari Sa'id bin Abi 'Arubah serta Dawud bin Abi Hind. Bersama 'Ali bin Mushir, ia meriwayatkan hadits ila' Nabi ﷺ secara mursal."
  },
  "'Abdul Wahid bin Ziyad": {
   "ar": "عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ الْعَبْدِيُّ",
@@ -259,6 +269,11 @@
   "w": "w. 143 H",
   "ket": "Perawi hadits asal Madinah dari kalangan tabi'ut tabi'in. Sebagian ahli hadits seperti 'Ali bin al-Madini, Imam Ahmad, dan an-Nasa'i menilainya lemah dalam hafalan hadits."
  },
+ "'Abdurrahman bin Habib bin Ardak": {
+  "ar": "عَبْدُ الرَّحْمَٰنِ بْنُ حَبِيبِ بْنِ أَرْدَكَ",
+  "w": "w. abad 2 H",
+  "ket": "Perawi hadits asal Hijaz yang meriwayatkan hadits 'tsalatsun jidduhunna jidd' dari 'Atha' bin Abi Rabah. Para kritikus hadits berbeda penilaian terhadapnya: an-Nasa'i menilainya munkar al-hadits, sementara sebagian ulama lain memandangnya jujur dan menerima riwayatnya pada derajat hasan."
+ },
  "'Abdurrahman bin Ka'b bin Malik": {
   "ar": "عَبْدُ الرَّحْمَٰنِ بْنُ كَعْبِ بْنِ مَالِكٍ",
   "w": "w. 97/98 H",
@@ -373,6 +388,11 @@
   "ar": "أَبُو السَّمْحِ",
   "w": "abad 1 H",
   "ket": "Iyad radhiyallahu 'anhu, sahabat yang pernah berkhidmat melayani Rasulullah ﷺ dan masyhur melalui hadits tentang perbedaan penyucian kencing bayi laki-laki dan perempuan."
+ },
+ "Abu ash-Shahba'": {
+  "ar": "أبو الصهباء البكري",
+  "w": "abad 1 H",
+  "ket": "Tabi'in tsiqah, maula Ibnu 'Abbas, perawi yang bertanya kepada Ibnu 'Abbas tentang hitungan talak tiga pada masa Nabi ﷺ dalam Shahih Muslim."
  },
  "Abu ath-Thayyib ath-Thabari": {
   "ar": "أَبُو الطَّيِّبِ الطَّبَرِيُّ",
@@ -709,6 +729,11 @@
   "w": "w. abad ke-3 H",
   "ket": "Perawi hadits yang dinilai jujur (shaduq), namun para kritikus hadits mencatat hafalannya berubah di penghujung usia (taghayyara bi-akhirah) sehingga riwayat tambahannya dinilai lemah apabila menyendiri, termasuk dalam sanad tambahan lafaz 'min makanihima' pada hadits khiyar majelis."
  },
+ "Ahmad bin Mani'": {
+  "ar": "أَحْمَدُ بْنُ مَنِيعٍ الْبَغَوِيُّ",
+  "w": "160–244 H",
+  "ket": "Abu Ja'far Ahmad bin Mani' bin 'Abdirrahman al-Baghawi al-Baghdadi, imam dan hafizh hadits terpercaya asal Baghdad penyusun kitab al-Musnad serta guru bagi para penyusun kitab Sunan."
+ },
  "Aisyah": {
   "ar": "عَائِشَةُ بِنْتُ أَبِي بَكْرٍ",
   "w": "w. 57/58 H",
@@ -863,6 +888,11 @@
   "ar": "الْحَارِثُ بْنُ عَبْدِ الرَّحْمَٰنِ الْعَامِرِيُّ",
   "w": "w. ~130-an H",
   "ket": "Abu al-Harits al-Harits bin 'Abdirrahman bin 'Abdillah bin Sa'd bin Abi Dzubab ad-Dausi al-'Amiri al-Madani, perawi hadits dari generasi tabi'in junior asal Madinah. Para kritikus hadits menilainya jujur (shaduq) dan hasanul hadits; ia meriwayatkan hadits laknat atas penyuap dan penerima suap dari Abu Salamah bin 'Abdirrahman dari Abdullah bin 'Amr."
+ },
+ "al-Harits bin 'Ubaid": {
+  "ar": "الْحَارِثُ بْنُ عُبَيْدٍ الْإِيَادِيُّ",
+  "w": "w. abad 2 H",
+  "ket": "Abu Qudamah al-Harits bin 'Ubaid al-Iyadi al-Bashri, perawi hadits asal Bashrah yang dinilai jujur namun kerap keliru (shaduq yukhti') oleh para kritikus hadits. Ia menjadi perawi atsar Ibnu 'Abbas tentang ila' Jahiliah dan batas minimal empat bulan, yang terangkat derajatnya karena adanya penguat (mutabi') pada paruh kedua riwayat tersebut."
  },
  "al-Harits bin Abi Usamah": {
   "ar": "الْحَارِثُ بْنُ أَبِي أُسَامَةَ التَّمِيمِيُّ",
@@ -1104,10 +1134,20 @@
   "w": "w. 40 H",
   "ket": "Abul Hasan Ali bin Abi Thalib al-Hasyimi radhiyallahu 'anhu, sepupu sekaligus menantu Rasulullah ﷺ dan khalifah keempat dari Khulafaur Rasyidin. Dikenal luas kedalaman ilmunya dalam fikih dan peradilan."
  },
+ "'Ali bin al-Husain bin Waqid": {
+  "ar": "عَلِيُّ بْنُ الْحُسَيْنِ بْنِ وَاقِدٍ الْمَرْوَزِيُّ",
+  "w": "w. 211 H",
+  "ket": "Abu al-Hasan 'Ali bin al-Husain bin Waqid al-Marwazi, perawi hadits asal Marw yang dinilai jujur (shaduq) namun memiliki sejumlah kekeliruan hafalan. Jalurnya dari Hisyam bin Sa'd atas az-Zuhri menjadi salah satu sebab diperbincangkannya sanad hadits al-Miswar bin Makhramah tentang larangan talak sebelum nikah."
+ },
  "Ali bin al-Madini": {
   "ar": "عَلِيُّ بْنُ الْمَدِينِيِّ",
   "w": "161–234 H",
   "ket": "Abul Hasan 'Ali bin 'Abdillah bin Ja'far as-Sa'di al-Madini al-Bashri, imam besar ilmu 'ilal hadits dan guru utama Imam al-Bukhari serta Abu Dawud. Penilaiannya terhadap sanad hadits menjadi rujukan pokok para huffazh."
+ },
+ "'Ali bin Mushir": {
+  "ar": "عَلِيُّ بْنُ مُسْهِرٍ الْقُرَشِيُّ",
+  "w": "w. 189 H",
+  "ket": "Abu al-Hasan 'Ali bin Mushir al-Qurasyi al-Kufi, ulama hadits terpercaya (tsiqah) dan pernah menjabat qadhi di Mosul. Ia termasuk perawi tsiqah yang meriwayatkan hadits tentang ila' dan tahrim Nabi ﷺ dari Dawud bin Abi Hind secara mursal, sehingga menguatkan kelemahan jalur yang menyambungkannya."
  },
  "Ali bin Syaiban": {
   "ar": "عَلِيُّ بْنُ شَيْبَانَ الْحَنَفِيُّ",
@@ -1133,6 +1173,11 @@
   "ar": "علقمة بن وائل بن حجر",
   "w": "sekitar 115 H",
   "ket": "Tabi'in tsiqah dari Kufah, putra sahabat Wa'il bin Hujr yang banyak meriwayatkan tata cara shalat Nabi dari ayahnya"
+ },
+ "'Amir al-Ahwal": {
+  "ar": "عَامِرُ بْنُ عَبْدِ الْوَاحِدِ الْأَحْوَلُ",
+  "w": "w. abad 2 H",
+  "ket": "'Amir bin 'Abdil Wahid al-Ahwal al-Bashri, perawi hadits asal Bashrah yang meriwayatkan dari 'Atha' bin Abi Rabah dan Makhul. Para pakar jarh wa ta'dil menilainya jujur namun kadang keliru (shaduq yukhti'), dan ia merupakan guru al-Harits bin 'Ubaid dalam atsar Ibnu 'Abbas mengenai batas waktu ila'."
  },
  "'Amir bin 'Abdillah bin az-Zubair": {
   "ar": "عَامِرُ بْنُ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ",
@@ -1183,6 +1228,11 @@
   "ar": "عَمْرُو بْنُ خَارِجَةَ الْأَسَدِيُّ",
   "w": "w. abad 1 H",
   "ket": "'Amr bin Kharijah al-Asadi al-Anshari radhiyallahu 'anhu, sahabat Nabi ﷺ yang mendengar langsung khutbah Rasulullah ﷺ pada Haji Wada' di Mina. Jalur riwayatnya melalui at-Tirmidzi, an-Nasa'i, Ibnu Majah, dan Ahmad menjadi penguat utama hadits larangan wasiat bagi ahli waris."
+ },
+ "'Amr bin Muslim": {
+  "ar": "عَمْرُو بْنُ مُسْلِمٍ الْجَنَدِيُّ",
+  "w": "w. abad 2 H",
+  "ket": "'Amr bin Muslim al-Janadi al-Yamani, perawi hadits dari generasi tabi'in yang meriwayatkan dari 'Ikrimah dan Thawus. Sejumlah ahli hadits melemahkannya sehingga riwayatnya tentang 'iddah satu haid bagi wanita yang berkhulu' dinilai dha'if oleh para peneliti hadits."
  },
  "'Amr bin Salamah": {
   "ar": "عَمْرُو بْنُ سَلَمَةَ الْجَرْمِيُّ",
@@ -1239,6 +1289,11 @@
   "w": "w. awal abad ke-2 H",
   "ket": "An-Nu'man bin Abi 'Ayyasy az-Zuraqi al-Anshari al-Madani, tabi'in Madinah yang terpercaya (tsiqah) dan banyak meriwayatkan dari sejumlah sahabat Nabi ﷺ."
  },
+ "an-Nu'man bin Abi al-Jaun": {
+  "ar": "النُّعْمَانُ بْنُ أَبِي الْجَوْنِ الْكِنْدِيُّ",
+  "w": "w. abad 1 H",
+  "ket": "An-Nu'man bin Abi al-Jaun (atau an-Nu'man bin Syarahil) al-Kindi, pemuka kabilah Kindah yang datang menemui Rasulullah ﷺ di Madinah untuk menikahkan putrinya (dikenal sebagai putri al-Jaun / Umaimah binti an-Nu'man) dengan beliau pada tahun ke-7 H."
+ },
  "an-Nu'man bin Basyir": {
   "ar": "النُّعْمَانُ بْنُ بَشِيرٍ الْأَنْصَارِيُّ",
   "w": "2–65 H",
@@ -1273,6 +1328,11 @@
   "ar": "الإِمَامُ الرَّافِعِيُّ",
   "w": "555–623 H",
   "ket": "Abu al-Qasim 'Abdul Karim bin Muhammad ar-Rafi'i al-Qazwini, salah seorang dari dua Syaikhain (bersama Imam an-Nawawi) pentahqiq utama madzhab Syafi'i. Karya monumentalnya Fath al-'Aziz (asy-Syarh al-Kabir) menjadi sumber takhrij al-Badr al-Munir dan at-Talkhish al-Habir."
+ },
+ "ar-Rubayyi' binti Mu'awwidz": {
+  "ar": "الرُّبَيِّعُ بِنْتُ مُعَوِّذٍ الْأَنْصَارِيَّةُ",
+  "w": "w. setelah 70 H",
+  "ket": "Ar-Rubayyi' binti Mu'awwidz bin 'Afra' al-Anshariyyah radhiyallahu 'anha, sahabat wanita mulia peserta Bai'at ar-Ridhwan yang sering meriwayatkan hadits fikih, termasuk kisah khulu'-nya di masa Khalifah Utsman bin 'Affan serta penetapan masa 'iddah satu kali haid."
  },
  "ar-Ruyani": {
   "ar": "أبو المحاسن عبد الواحد بن إسماعيل الروياني",
@@ -1323,6 +1383,11 @@
   "ar": "الصَّعْبُ بْنُ جَثَّامَةَ اللَّيْثِيُّ",
   "w": "w. masa Khalifah Abu Bakar/Utsman",
   "ket": "Ash-Sha'b bin Jatstsamah bin Qais al-Laitsi radhiyallahu 'anhu, sahabat Nabi ﷺ yang tinggal di kawasan al-Abwa' dan Waddan di dekat Makkah; ia pernah menghadiahkan daging keledai liar kepada Rasulullah ﷺ ketika beliau sedang berihram dan meriwayatkan hadits shahih tentang larangan menetapkan hima kecuali bagi Allah dan Rasul-Nya."
+ },
+ "ash-Shalt bin Dinar": {
+  "ar": "الصَّلْتُ بْنُ دِينَارٍ الْأَزْدِيُّ",
+  "w": "w. abad 2 H",
+  "ket": "Abu Syu'aib ash-Shalt bin Dinar al-Azdi al-Bashri, perawi asal Bashrah yang menukil kesepakatan sepuluh ahli fikih tabi'in—seperti al-Hasan al-Bashri, Ibnu Sirin, 'Atha', Mujahid, dan Thawus—bahwa pelaku zhihar yang telanjur mencampuri istrinya sebelum berkafarat tetap hanya berkewajiban satu kafarat."
  },
  "ash-Shan'ani": {
   "ar": "الإِمَامُ الصَّنْعَانِيُّ",
@@ -1453,6 +1518,11 @@
   "ar": "عَوْنُ بْنُ أَبِي جُحَيْفَةَ السُّوَائِيُّ",
   "w": "w. 116 H",
   "ket": "Tabi'in terpercaya (tsiqah) asal Kufah, putra sahabat Abu Juhaifah Wahb bin 'Abdillah as-Suwa'i radhiyallahu 'anhu. Ia menjadi perawi utama hadits-hadits ayahnya dalam Shahih al-Bukhari dan kitab-kitab Sunan, termasuk hadits laknat atas pemakan dan pemberi riba."
+ },
+ "Aus bin ash-Shamit": {
+  "ar": "أَوْسُ بْنُ الصَّامِتِ الْأَنْصَارِيُّ",
+  "w": "w. 34 H",
+  "ket": "Aus bin ash-Shamit bin Qais al-Anshari al-Khazraji radhiyallahu 'anhu, sahabat mulia peserta Perang Badar dan saudara kandung 'Ubadah bin ash-Shamit. Ia adalah suami Khaulah binti Tsa'labah yang peristiwa zhiharnya menjadi sebab turunnya ayat-ayat zhihar dalam QS. Al-Mujadilah."
  },
  "Ayyub as-Sakhtiyani": {
   "ar": "أَيُّوبُ السَّخْتِيَانِيُّ",
@@ -1629,6 +1699,11 @@
   "w": "w. sekitar 23 H",
   "ket": "Abu 'Amir Ghailan bin Salamah bin Mu'attib ats-Tsaqafi radhiyallahu 'anhu, pemuka kabilah Tsaqif di Tha'if sekaligus penyair Arab terkemuka. Ia masuk Islam ketika memiliki sepuluh istri yang turut masuk Islam bersamanya, lalu diperintahkan Nabi ﷺ memilih empat orang di antara mereka."
  },
+ "Ghalib bin 'Ubaidillah al-Jazari": {
+  "ar": "غَالِبُ بْنُ عُبَيْدِ اللَّهِ الْجَزَرِيُّ",
+  "w": "w. abad 2 H",
+  "ket": "Perawi hadits asal al-Jazirah (al-'Uqaili) yang dinilai lemah (dha'if) dan ditinggalkan riwayatnya oleh para pakar jarh wa ta'dil seperti al-Bukhari, Abu Hatim, dan an-Nasa'i. Keberadaannya menjadi sebab kelemahan riwayat Ibnu 'Adi tentang lafaz 'al-'ataq' pada hadits talak bercanda."
+ },
  "Ghundar": {
   "ar": "مُحَمَّدُ بْنُ جَعْفَرٍ الْهُذَلِيُّ (غُنْدَرٌ)",
   "w": "w. 193 H",
@@ -1638,6 +1713,11 @@
   "ar": "حبيب بن أبي ثابت",
   "w": "w. 119 H",
   "ket": "Tabi'in faqih dan perawi dari Kufah; para ahli hadits mencatat ia banyak melakukan tadlis dan irsal serta tidak mendengar langsung dari 'Urwah."
+ },
+ "Habibah binti Sahl": {
+  "ar": "حَبِيبَةُ بِنْتُ سَهْلٍ الْأَنْصَارِيَّةُ",
+  "w": "w. abad 1 H",
+  "ket": "Habibah binti Sahl bin Tsa'labah al-Anshariyyah radhiyallahu 'anha, sahabat wanita Anshar yang pernah menikah dengan Tsabit bin Qais bin Syammas. Dalam riwayat ulama Madinah (seperti Imam Malik dalam al-Muwaththa' dan Abu Dawud), dialah istri Tsabit yang mengajukan khulu' di hadapan Rasulullah ﷺ."
  },
  "Hafshah binti 'Umar": {
   "ar": "حَفْصَةُ بِنْتُ عُمَرَ بْنِ الْخَطَّابِ",
@@ -1734,6 +1814,11 @@
   "w": "w. 154 H",
   "ket": "Imam dan hafizh hadits tsiqah dari Bashrah; termasuk murid terkemuka Qatadah dan Yahya bin Abi Katsir yang riwayatnya banyak dimuat dalam Kutub as-Sittah."
  },
+ "Hisyam bin 'Ammar": {
+  "ar": "هِشَامُ بْنُ عَمَّارٍ الدِّمَشْقِيُّ",
+  "w": "153–245 H",
+  "ket": "Abu al-Walid Hisyam bin 'Ammar bin Nushair as-Sulami ad-Dimasyqi, khatib, qari, dan ahli hadits terkemuka di Damaskus yang menjadi guru al-Bukhari dan Ibnu Majah. Ia dinilai jujur (shaduq), namun para pakar hadits mencatat kekeliruan pada usia senja, termasuk dugaan sisipan (idraj) pada riwayatnya tentang pemaafan bisikan hati."
+ },
  "Hisyam bin 'Urwah": {
   "ar": "هِشَامُ بْنُ عُرْوَةَ بْنِ الزُّبَيْرِ",
   "w": "w. 146 H",
@@ -1743,6 +1828,11 @@
   "ar": "هِشَامُ بْنُ حَسَّانَ الْقُرْدُوسِيُّ الْبَصْرِيُّ",
   "w": "w. 147/148 H",
   "ket": "Abu 'Abdillah Hisyam bin Hassan al-Azdi al-Qurdusi al-Bashri, imam hadits terpercaya (tsiqah) asal Bashrah yang terkenal sebagai perawi paling kuat dari Muhammad bin Sirin. Ia menjadi poros periwayatan atsar Abu Hurairah tentang larangan perempuan menikahkan dirinya sendiri atau perempuan lain."
+ },
+ "Hisyam bin Sa'd": {
+  "ar": "هِشَامُ بْنُ سَعْدٍ الْمَدَنِيُّ",
+  "w": "w. 160 H",
+  "ket": "Abu 'Abbad Hisyam bin Sa'd al-Madani, perawi hadits asal Madinah yang dinilai jujur (shaduq) namun lemah hafalannya oleh sejumlah kritikus hadits seperti Yahya bin Sa'id al-Qaththan dan an-Nasa'i. Riwayatnya dari az-Zuhri tentang talak sebelum nikah diperselisihkan sanadnya dan dinilai ber-'illat."
  },
  "Hisyam bin Yusuf": {
   "ar": "هِشَامُ بْنُ يُوسُفَ الصَّنْعَانِيُّ",
@@ -1938,6 +2028,11 @@
   "ar": "ابْنُ قَيِّمِ الْجَوْزِيَّةِ",
   "w": "691–751 H",
   "ket": "Syamsuddin Abu Abdillah Muhammad bin Abi Bakr az-Zur'i ad-Dimasyqi, murid utama Ibnu Taimiyah yang ahli fikih, hadits, dan tazkiyah. Penulis Zad al-Ma'ad, I'lam al-Muwaqqi'in, dan Ighatsat al-Lahfan."
+ },
+ "Ibnu al-Wazir": {
+  "ar": "محمد بن إبراهيم بن علي الوزير اليماني",
+  "w": "840 H",
+  "ket": "Ulama besar Yaman bidang hadits, ushul, dan fikih; pengarang al-'Awashim wal-Qawashim yang banyak dirujuk ash-Shan'ani."
  },
  "Ibnu ar-Rif'ah": {
   "ar": "ابْنُ الرِّفْعَةِ الْأَنْصَارِيُّ",
@@ -2194,10 +2289,20 @@
   "w": "w. abad ke-2 H",
   "ket": "Abu 'Abdirrahman Ishaq bin Usaid al-Anshari al-Khurasani, perawi hadits pada jalur Sunan Abi Dawud tentang jual beli 'inah. Abu Hatim ar-Razi menilainya tidak dikenal luas dan haditsnya tidak dapat dijadikan pegangan, sementara adz-Dzahabi mencatat riwayat 'inah termasuk di antara kemungkarannya."
  },
+ "Isma'il al-Qadhi": {
+  "ar": "إِسْمَاعِيلُ بْنُ إِسْحَاقَ الْقَاضِي",
+  "w": "199–282 H",
+  "ket": "Abu Ishaq Isma'il bin Ishaq bin Isma'il al-Azdi al-Jahdhami al-Maliki, imam besar madzhab Maliki, hafizh hadits, dan hakim agung (qadhi) di Baghdad. Karyanya Ahkam al-Qur'an banyak menghimpun atsar shahih sahabat dan tabi'in, termasuk berbagai riwayat tentang tuntutan wuquf dalam ila'."
+ },
  "Isma'il bin 'Ayyasy": {
   "ar": "إِسْمَاعِيلُ بْنُ عَيَّاشٍ",
   "w": "106–181 H",
   "ket": "Abu 'Utbah Isma'il bin 'Ayyasy al-'Ansi al-Himshi, perawi hadits asal Syam. Para kritikus hadits menilai riwayatnya dari guru-guru Syam dapat diterima, namun riwayatnya dari selain penduduk Syam (seperti ulama Hijaz dan Irak) banyak mengalami kekeliruan sehingga berstatus dha'if."
+ },
+ "Isma'il bin Muslim al-Makki": {
+  "ar": "إِسْمَاعِيلُ بْنُ مُسْلِمٍ الْمَكِّيُّ",
+  "w": "w. ~150 H",
+  "ket": "Abu Ishaq Isma'il bin Muslim al-Makki (asal Bashrah lalu menetap di Makkah), seorang ahli fikih yang riwayat haditsnya dinilai lemah (dha'if) oleh para pakar hadits seperti Imam Ahmad, Yahya bin Ma'in, dan an-Nasa'i karena hafalannya yang sering keliru."
  },
  "Isra'il bin Yunus": {
   "ar": "إِسْرَائِيلُ بْنُ يُونُسَ بْنِ أَبِي إِسْحَاقَ السَّبِيعِيُّ",
@@ -2354,6 +2459,11 @@
   "w": "w. 137 H",
   "ket": "Abu 'Aun Khashif bin 'Abdirrahman al-Jazari al-Harrani, tabi'in ahli ibadah dari kawasan al-Jazirah. Meski dikenal saleh, para kritikus hadits mencatat kelemahan pada hafalannya sehingga riwayatnya dinilai lunak (fihi lin)."
  },
+ "Khaulah binti Tsa'labah": {
+  "ar": "خَوْلَةُ بِنْتُ ثَعْلَبَةَ الْأَنْصَارِيَّةُ",
+  "w": "w. abad 1 H",
+  "ket": "Khaulah (disebut pula Khuwailah) binti Tsa'labah bin Ashram al-Anshariyyah al-Khazrajiyyah radhiyallahu 'anha, sahabiah mulia istri Aus bin ash-Shamit yang mengadukan peristiwa zhihar suaminya kepada Rasulullah ﷺ sehingga Allah menurunkan QS. Al-Mujadilah ayat 1–4."
+ },
  "Khaulah binti Yasar": {
   "ar": "خَوْلَةُ بِنْتُ يَسَارٍ",
   "w": "abad 1 H",
@@ -2363,6 +2473,16 @@
   "ar": "خَوَّاتُ بْنُ جُبَيْرٍ الْأَنْصَارِيُّ",
   "w": "w. 40 H",
   "ket": "Abu 'Abdillah (atau Abu Shalih) Khawwat bin Jubair al-Anshari al-Ausi radhiyallahu 'anhu, sahabat mulia yang memperoleh bagian rampasan Perang Badar serta turut dalam Perang Khandaq dan peperangan sesudahnya; ayah tabi'in Shalih bin Khawwat dan wafat di Madinah pada usia 74 tahun."
+ },
+ "Khushaif al-Jazari": {
+  "ar": "خُصَيْفُ بْنُ عَبْدِ الرَّحْمَٰنِ الْجَزَرِيُّ",
+  "w": "w. 137 H",
+  "ket": "Abu 'Aun Khushaif bin 'Abdirrahman al-Jazari al-Harrani, tabi'in junior asal Jazirah yang dikenal baik pribadinya namun dinilai lemah (dha'if) hafalannya oleh mayoritas kritikus hadits, terutama bila menyendiri meriwayatkan hadits hukum."
+ },
+ "Kulaib bin Syihab": {
+  "ar": "كُلَيْبُ بْنُ شِهَابٍ الْجَرْمِيُّ",
+  "w": "w. abad 1 H",
+  "ket": "Abu 'Ashim Kulaib bin Syihab al-Jarmi al-Kufi, tabi'in asal Kufah yang meriwayatkan hadits dari 'Ali bin Abi Thalib, Ibnu 'Abbas, dan Abu Hurairah. Para kritikus hadits seperti Ibnu Hajar menilainya shaduq (jujur), sehingga riwayatnya tentang menutup mulut pelaku li'an menjelang sumpah kelima dinilai berderajat hasan."
  },
  "Kuraib maula Ibnu 'Abbas": {
   "ar": "كُرَيْبُ بْنُ أَبِي مُسْلِمٍ مَوْلَى ابْنِ عَبَّاسٍ",
@@ -2439,10 +2559,20 @@
   "w": "w. 74 H",
   "ket": "Abu Sulaiman Malik bin al-Huwairits al-Laitsi al-Bashri radhiyallahu 'anhu, sahabat muda yang tinggal menimba ilmu bersama Rasulullah ﷺ di Madinah selama dua puluh hari lalu menetap di Bashrah. Ia meriwayatkan hadits perintah adzan apabila waktu shalat telah tiba."
  },
+ "Mariyah al-Qibthiyyah": {
+  "ar": "مَارِيَةُ الْقِبْطِيَّةُ",
+  "w": "w. 16 H",
+  "ket": "Mariyah binti Syam'un al-Qibthiyyah radhiyallahu 'anha, sahaya mulia hadiah al-Muqauqis penguasa Mesir kepada Rasulullah ﷺ yang melahirkan putra beliau, Ibrahim. Namanya disebut dalam sejumlah riwayat tafsir dan hadits mengenai peristiwa tahrim (pengharaman atas diri sendiri) di awal Surah At-Tahrim."
+ },
  "Marwan bin al-Hakam": {
   "ar": "مَرْوَانُ بْنُ الْحَكَمِ",
   "w": "2–65 H",
   "ket": "Marwan bin al-Hakam bin Abi al-'Ash al-Umawi, pernah menjabat gubernur Madinah pada masa Mu'awiyah bin Abi Sufyan sebelum menjadi khalifah Bani Umayyah pada 64 H."
+ },
+ "Maslamah bin 'Alqamah": {
+  "ar": "مَسْلَمَةُ بْنُ عَلْقَمَةَ الْمَازِنِيُّ",
+  "w": "w. abad 2 H",
+  "ket": "Abu Muhammad Maslamah bin 'Alqamah al-Mazini al-Bashri, perawi hadits asal Bashrah yang dinilai lemah oleh para pakar 'ilal dan kerap membawakan riwayat munkar dari gurunya Dawud bin Abi Hind. Ia menyendiri menyambungkan sanad hadits Aisyah tentang ila' dan tahrim Nabi ﷺ, menyelisihi para perawi lebih kuat yang meriwayatkannya secara mursal."
  },
  "Masruq bin al-Ajda'": {
   "ar": "مسروق بن الأجدع الهمداني",
@@ -2668,6 +2798,11 @@
   "ar": "مُطَرِّفُ بْنُ عَبْدِ اللَّهِ بْنِ الشِّخِّيرِ",
   "w": "w. 95 H",
   "ket": "Abu 'Abdillah Mutharrif bin 'Abdillah bin asy-Syikhkhir al-'Amiri al-Bashri, tabi'in senior yang terpercaya (tsiqah), ahli ibadah, dan pemuka ulama Bashrah. Ia meriwayatkan hadits dari ayahnya serta sahabat-sahabat besar seperti 'Ali, 'Utsman, dan 'Aisyah."
+ },
+ "Nafi' bin 'Ujair": {
+  "ar": "نَافِعُ بْنُ عُجَيْرِ بْنِ عَبْدِ يَزِيدَ الْمُطَّلِبِيُّ",
+  "w": "w. abad 1/2 H",
+  "ket": "Tabi'in dari keluarga besar Bani al-Muththalib, keponakan sahabat Rukanah bin 'Abdi Yazid. Ia menjadi perawi jalur riwayat Abu Dawud dan asy-Syafi'i tentang kisah Rukanah menceraikan istrinya Suhaimah dengan lafaz al-battah."
  },
  "Nafi' maula Ibnu 'Umar": {
   "ar": "نَافِعٌ مَوْلَى ابْنِ عُمَرَ",
@@ -2989,6 +3124,11 @@
   "w": "w. 138 H",
   "ket": "Abu Yazid Suhail bin Abi Shalih Dzakwan as-Samman al-Madani, perawi hadits tsiqah yang haditsnya banyak diriwayatkan Muslim dan para penyusun Sunan, namun para pakar 'ilal mencatat adanya beberapa kekeliruan hafalan pada sebagian riwayatnya di usia lanjut."
  },
+ "Suhaimah al-Muzaniyyah": {
+  "ar": "سُهَيْمَةُ الْمُزَنِيَّةُ",
+  "w": "w. abad 1 H",
+  "ket": "Suhaimah al-Muzaniyyah radhiyallahu 'anha, istri sahabat Rukanah bin 'Abdi Yazid al-Muththalibi yang ditalak dengan lafaz al-battah hingga melahirkan riwayat penting mengenai peran niat dan sumpah suami pada lafaz talak sindiran."
+ },
  "Sulaik al-Ghathafani": {
   "ar": "سُلَيْكٌ الْغَطَفَانِيُّ",
   "w": "w. abad 1 H",
@@ -3038,6 +3178,11 @@
   "ar": "شَرِيكُ بْنُ عَبْدِ اللهِ النَّخَعِيُّ",
   "w": "w. 177 H",
   "ket": "Abu 'Abdillah Syarik bin 'Abdillah an-Nakha'i al-Kufi, hakim (qadhi) Kufah dan ahli fikih-hadits dari generasi atba'ut-tabi'in; dinilai jujur (shaduq), tetapi hafalannya banyak berubah setelah menjabat qadhi sehingga para ahli hadits melemahkan riwayat yang ia sendirian membawanya."
+ },
+ "Syarik bin Sahma'": {
+  "ar": "شَرِيكُ بْنُ سَحْمَاءَ الْبَلَوِيُّ",
+  "w": "w. abad 1 H",
+  "ket": "Syarik bin 'Abdah al-Balawi (dikenal dengan nisbah ibunya, Sahma'), sahabat Anshar sekutu Bani 'Amr bin 'Auf. Namanya masyhur disebut dalam riwayat kisah sumpah li'an Hilal bin Umayyah di masa Rasulullah ﷺ."
  },
  "Syarqi bin Qathami": {
   "ar": "شَرْقِيُّ بْنُ قَطَامِيٍّ الْكَلْبِيُّ",
@@ -3149,6 +3294,11 @@
   "w": "w. 34 H",
   "ket": "Abu al-Walid 'Ubadah bin ash-Shamit al-Khazraji al-Anshari radhiyallahu 'anhu, salah seorang naqib (wakil kaum) pada Bai'at 'Aqabah, peserta Perang Badar, pengajar Al-Qur'an di Shuffah, serta qadhi pertama di Palestina. Haditsnya menjadi dalil pokok mengenai wajibnya membaca Surah al-Fatihah dalam shalat."
  },
+ "'Ubaid bin 'Umair": {
+  "ar": "عُبَيْدُ بْنُ عُمَيْرٍ اللَّيْثِيُّ",
+  "w": "w. 68/74 H",
+  "ket": "Abu 'Ashim 'Ubaid bin 'Umair bin Qatadah al-Laitsi al-Makki, tabi'in senior yang terpercaya (tsiqah) dan penceramah (qashsh) resmi penduduk Makkah pada masa 'Umar bin al-Khaththab, banyak meriwayatkan dari para sahabat besar termasuk Ibnu 'Abbas."
+ },
  "'Ubaid bin al-Qasim": {
   "ar": "عُبَيْدُ بْنُ الْقَاسِمِ الْأَسَدِيُّ",
   "w": "abad ke-2 H",
@@ -3168,6 +3318,11 @@
   "ar": "عُبَيْدُ اللهِ بْنُ عُمَرَ الْعُمَرِيُّ",
   "w": "w. 147 H",
   "ket": "Abu 'Utsman 'Ubaidullah bin 'Umar bin Hafsh bin 'Ashim bin 'Umar bin al-Khaththab al-Madani, imam hadits terpercaya (tsiqah tsabt) dari Madinah sekaligus salah seorang murid paling utama Nafi' maula Ibnu 'Umar."
+ },
+ "'Ubaidullah bin Abi Ja'far": {
+  "ar": "عُبَيْدُ اللَّهِ بْنُ أَبِي جَعْفَرٍ الْمِصْرِيُّ",
+  "w": "60–135 H",
+  "ket": "Abu Bakr 'Ubaidullah bin Abi Ja'far al-Mishri, ulama tabi'in junior, ahli ibadah, dan mufti terpercaya (tsiqah) di Mesir. Karena ia lahir sekitar tahun 60 H—jauh sesudah wafatnya 'Ubadah bin ash-Shamit pada tahun 34 H—riwayatnya dari 'Ubadah dinilai terputus (munqathi')."
  },
  "'Ubaidullah bin Musa": {
   "ar": "عُبَيْدُ اللَّهِ بْنُ مُوسَى الْعَبْسِيُّ",
@@ -3324,6 +3479,11 @@
   "w": "w. abad 2 H",
   "ket": "Abu al-'Abbas 'Utbah bin Humaid adh-Dhabbi al-Bashri, perawi hadits asal Bashrah yang menjadi guru Isma'il bin 'Ayyasy dalam periwayatan hadits Mu'adz bin Jabal tentang sedekah sepertiga harta. Para ulama hadits menilainya lemah (dha'if) dalam hafalan."
  },
+ "'Utsman al-Batti": {
+  "ar": "عُثْمَانُ بْنُ مُسْلِمٍ الْبَتِّيُّ",
+  "w": "w. 143 H",
+  "ket": "Abu 'Amr 'Utsman bin Muslim al-Batti al-Bashri, ahli fikih dan tabi'in junior terkemuka di Bashrah yang sezaman dengan Imam Abu Hanifah. Ia termasuk ulama klasik yang berpendapat bahwa orang mabuk tidak berlaku akad, jual beli, maupun talaknya karena hilangnya akal."
+ },
  "Utsman bin 'Affan": {
   "ar": "عُثْمَانُ بْنُ عَفَّانَ",
   "w": "w. 35 H",
@@ -3469,6 +3629,11 @@
   "w": "w. abad 2 H",
   "ket": "Yunus bin Rasyid al-Harrani al-Jazari, perawi hadits yang meriwayatkan jalur bersambung hadits pengecualian wasiat dengan izin ahli waris dari 'Ikrimah dari Ibnu 'Abbas radhiyallahu 'anhuma; para ulama hadits termasuk Ibnu Hajar mencatat bahwa yang lebih dikenal dari jalur tersebut adalah riwayat mursal."
  },
+ "Yusuf bin Mahak": {
+  "ar": "يُوسُفُ بْنُ مَاهَكَ الْفَارِسِيُّ الْمَكِّيُّ",
+  "w": "w. 113/114 H",
+  "ket": "Tabi'in terpercaya (tsiqah) asal Makkah yang banyak meriwayatkan hadits dari Abu Hurairah, Aisyah, Ibnu 'Abbas, dan Ibnu 'Umar; menjadi penghubung utama riwayat hadits talak bercanda dalam kitab-kitab Sunan."
+ },
  "Zadzan": {
   "ar": "زَاذَانُ أَبُو عُمَرَ الْكِنْدِيُّ",
   "w": "w. 82 H",
@@ -3493,6 +3658,11 @@
   "ar": "زَيْدُ بْنُ أَرْقَمَ الْأَنْصَارِيُّ",
   "w": "w. 66/68 H",
   "ket": "Abu 'Amr Zaid bin Arqam al-Khazraji al-Anshari radhiyallahu 'anhu, sahabat muda Anshar yang turut menyertai Rasulullah ﷺ dalam tujuh belas peperangan lalu menetap di Kufah. Ia meriwayatkan hadits sejarah penghapusan kebolehan berbicara di dalam shalat."
+ },
+ "Zaid bin Aslam": {
+  "ar": "زَيْدُ بْنُ أَسْلَمَ الْعَدَوِيُّ",
+  "w": "w. 136 H",
+  "ket": "Abu Usamah Zaid bin Aslam al-'Adawi al-Madani, maula 'Umar bin al-Khaththab, tabi'in terpercaya (tsiqah), ahli fikih, dan ahli tafsir terkemuka di Madinah yang menjadi guru Imam Malik dan ayah dari 'Abdurrahman bin Zaid bin Aslam."
  },
  "Zaid bin Haritsah": {
   "ar": "زَيْدُ بْنُ حَارِثَةَ",
@@ -3548,5 +3718,10 @@
   "ar": "زُفَرُ بْنُ الْهُذَيْلِ الْعَنْبَرِيُّ",
   "w": "110–158 H",
   "ket": "Abu al-Hudzail Zufar bin al-Hudzail al-'Anbari, salah satu murid senior terkemuka Imam Abu Hanifah yang dikenal tajam dalam qiyas dan fikih; pernah menjabat qadhi di Bashrah."
+ },
+ "Zurarah bin Aufa": {
+  "ar": "زُرَارَةُ بْنُ أَوْفَى الْعَامِرِيُّ",
+  "w": "w. 93 H",
+  "ket": "Abu Hajib Zurarah bin Aufa al-'Amiri al-Harsyi al-Bashri, tabi'in terpercaya (tsiqah), ahli ibadah, dan qadhi Bashrah yang meriwayatkan hadits masyhur dari Abu Hurairah tentang pemaafan bisikan hati dalam Shahih al-Bukhari dan Shahih Muslim."
  }
 }
