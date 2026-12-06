@@ -2,11 +2,11 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 16:00 WIB_
+_Diperbarui build.py, 2026-12-06 16:18 WIB_
 
-- Hadits berterjemah: **249 / 1568** · bersyarah: **249** (Tier A: 26, B: 90, C: 133)
-- `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012, B013, B014, B015, B016, B017, B018
-- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13
+- Hadits berterjemah: **297 / 1568** · bersyarah: **297** (Tier A: 33, B: 113, C: 151)
+- `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012, B013, B014, B015, B016, B017, B018, B019, B020
+- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13, B016: 16, B017: 32
 <!-- OTOMATIS:SELESAI -->
 
 ## Status Proyek
@@ -23,5 +23,5 @@ _Diperbarui build.py, 2026-12-06 16:00 WIB_
 
 ## Posisi Terakhir & Langkah Berikutnya
 - **Muqaddimah + Kitab Thaharah TUNTAS 100% (2026-12-06)**: Bab 0 (`m0`) dan Bab 1–10 (`h1–h150`) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`).
-- **Kitab Shalat — Gelombang 3A–3B tuntas (2026-12-06)**: Bab 11–15 (`h151–h249`, 99 hadits) lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 3,4 MB; total 249 hadits + `m0`); pembuka `bab.json` Bab 16–18 juga tuntas.
-- Lanjutkan **Gelombang 4A**: Bab 16 (`h250–h265`) + Bab 17 Bagian 1 (`h266–h297`) + `bab.json` Bab 19–20.
+- **Kitab Shalat — Gelombang 3A–4A tuntas (2026-12-06)**: Bab 11–16 (`h151–h265`) tuntas penuh dan Bab 17 Bagian 1 (`h266–h297`) lulus `cek_mutu.py` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 4,11 MB; total 297/532 hadits + `m0`); pembuka `bab.json` Bab 0–20 juga tuntas.
+- Lanjutkan **Gelombang 4B**: Bab 17 Bagian 2 (`h298–h328`) + Bab 18 (`h329–h348`) + `bab.json` Bab 21–22.
