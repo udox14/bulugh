@@ -2,11 +2,11 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 14:36 WIB_
+_Diperbarui build.py, 2026-12-06 15:02 WIB_
 
-- Hadits berterjemah: **3 / 1568** · bersyarah: **3** (Tier A: 1, B: 1, C: 1)
-- `bab.json` selesai: B001
-- Rincian per bab: B001: 3
+- Hadits berterjemah: **66 / 1568** · bersyarah: **66** (Tier A: 12, B: 30, C: 24)
+- `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010
+- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9
 <!-- OTOMATIS:SELESAI -->
 
 ## Status Proyek
@@ -22,4 +22,5 @@ _Diperbarui build.py, 2026-12-06 14:36 WIB_
 - **Bab 1 (*Bab al-Miyah*)**: `h5` (*qullatain*) dinaikkan dari B → **A** karena menjadi poros utama khilaf 4 madzhab dalam batas air sedikit/banyak; `h13` (*uhillat lana maitatani wa damani*) dinaikkan dari C → **B** karena menjadi kaidah besar pengecualian bangkai & darah.
 
 ## Posisi Terakhir & Langkah Berikutnya
-- Lanjutkan eksekusi **Jilid 1 · Ibadah I: Thaharah & Shalat** (Bab 0–27: `m0`, sisa Bab 1 `h2, h3, h5–h10, h12–h15`, lalu Bab 2–27) menggunakan alur `PROMPT-JILID.md`.
+- **Gelombang 1 tuntas (2026-12-06)**: Bab 0 (`m0`) dan Bab 1–5 (`h1–h66`, 66 hadits) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 1,58 MB); pembuka `bab.json` Bab 6–10 juga sudah tuntas.
+- Lanjutkan **Gelombang 2**: selesaikan sisa Kitab Thaharah Bab 6–10 (`h67–h150`) serta pembuka Bab 11–14 Kitab Shalat.
