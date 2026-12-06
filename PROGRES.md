@@ -2,11 +2,11 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 15:02 WIB_
+_Diperbarui build.py, 2026-12-06 15:14 WIB_
 
-- Hadits berterjemah: **66 / 1568** · bersyarah: **66** (Tier A: 12, B: 30, C: 24)
-- `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010
-- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9
+- Hadits berterjemah: **107 / 1568** · bersyarah: **107** (Tier A: 16, B: 43, C: 48)
+- `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012
+- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22
 <!-- OTOMATIS:SELESAI -->
 
 ## Status Proyek
@@ -22,5 +22,6 @@ _Diperbarui build.py, 2026-12-06 15:02 WIB_
 - **Bab 1 (*Bab al-Miyah*)**: `h5` (*qullatain*) dinaikkan dari B → **A** karena menjadi poros utama khilaf 4 madzhab dalam batas air sedikit/banyak; `h13` (*uhillat lana maitatani wa damani*) dinaikkan dari C → **B** karena menjadi kaidah besar pengecualian bangkai & darah.
 
 ## Posisi Terakhir & Langkah Berikutnya
-- **Gelombang 1 tuntas (2026-12-06)**: Bab 0 (`m0`) dan Bab 1–5 (`h1–h66`, 66 hadits) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 1,58 MB); pembuka `bab.json` Bab 6–10 juga sudah tuntas.
-- Lanjutkan **Gelombang 2**: selesaikan sisa Kitab Thaharah Bab 6–10 (`h67–h150`) serta pembuka Bab 11–14 Kitab Shalat.
+- **Gelombang 1 tuntas (2026-12-06)**: Bab 0 (`m0`) dan Bab 1–5 (`h1–h66`) lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1`.
+- **Gelombang 2A tuntas (2026-12-06)**: Bab 6–7 (`h67–h107`, 41 hadits) lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 2,02 MB; total 107 hadits + `m0`); pembuka `bab.json` Bab 11–12 Kitab Shalat juga tuntas.
+- Lanjutkan **Gelombang 2B**: selesaikan penutup Kitab Thaharah Bab 8–10 (`h108–h150`, 43 hadits) serta pembuka `bab.json` Bab 13–14 Kitab Shalat.
