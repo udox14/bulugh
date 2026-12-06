@@ -2,11 +2,11 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 16:18 WIB_
+_Diperbarui build.py, 2026-12-06 16:35 WIB_
 
-- Hadits berterjemah: **297 / 1568** · bersyarah: **297** (Tier A: 33, B: 113, C: 151)
-- `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012, B013, B014, B015, B016, B017, B018, B019, B020
-- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13, B016: 16, B017: 32
+- Hadits berterjemah: **348 / 1568** · bersyarah: **348** (Tier A: 42, B: 130, C: 176)
+- `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012, B013, B014, B015, B016, B017, B018, B019, B020, B021, B022
+- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13, B016: 16, B017: 63, B018: 20
 <!-- OTOMATIS:SELESAI -->
 
 ## Status Proyek
@@ -23,5 +23,5 @@ _Diperbarui build.py, 2026-12-06 16:18 WIB_
 
 ## Posisi Terakhir & Langkah Berikutnya
 - **Muqaddimah + Kitab Thaharah TUNTAS 100% (2026-12-06)**: Bab 0 (`m0`) dan Bab 1–10 (`h1–h150`) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`).
-- **Kitab Shalat — Gelombang 3A–4A tuntas (2026-12-06)**: Bab 11–16 (`h151–h265`) tuntas penuh dan Bab 17 Bagian 1 (`h266–h297`) lulus `cek_mutu.py` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 4,11 MB; total 297/532 hadits + `m0`); pembuka `bab.json` Bab 0–20 juga tuntas.
-- Lanjutkan **Gelombang 4B**: Bab 17 Bagian 2 (`h298–h328`) + Bab 18 (`h329–h348`) + `bab.json` Bab 21–22.
+- **Kitab Shalat — Gelombang 3A–4B tuntas (2026-12-06)**: Bab 11–18 (`h151–h348`, termasuk Bab 17 63 hadits & Bab 18 20 hadits) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 4,76 MB; total 348/532 hadits + `m0`); pembuka `bab.json` Bab 0–22 tuntas.
+- Lanjutkan **Gelombang 5A**: Bab 19 (`h349–h395`, 47 hadits) + seluruh sisa `bab.json` Jilid 1 (Bab 23–27).

@@ -19,6 +19,11 @@
   "w": "510–581 H",
   "ket": "Abu Muhammad 'Abdul Haqq bin 'Abdirrahman al-Azdi al-Isybili al-Andalusi (dikenal sebagai Ibnu al-Kharrath), al-hafizh besar ahli hadits dan kritikus sanad asal Andalusia. Karyanya al-Ahkam al-Kubra, al-Wustha, dan ash-Shughra kerap dirujuk Ibnu Hajar dalam menilai derajat hadits hukum."
  },
+ "'Abdul Jabbar bin Wa'il": {
+  "ar": "عبد الجبار بن وائل بن حجر",
+  "w": "112 H",
+  "ket": "Tabi'in dari Kufah, putra Wa'il bin Hujr; para ahli hadits menilai ia tidak mendengar langsung hadits dari ayahnya karena masih sangat kecil saat ayahnya wafat"
+ },
  "Abdullah bin 'Amr": {
   "ar": "عَبْدُ اللَّهِ بْنُ عَمْرِو بْنِ الْعَاصِ",
   "w": "w. 65 H",
@@ -74,6 +79,11 @@
   "w": "w. sekitar 140 H",
   "ket": "Abu Muhammad 'Abdullah bin Muhammad bin 'Aqil bin Abi Thalib al-Hasyimi al-Madani, perawi hadits dari generasi tabi'in junior. Para kritikus hadits berbeda penilaian terhadap hafalannya: at-Tirmidzi dan al-Bukhari menerima sebagian haditsnya sebagai hasan, sementara Abu Hatim dan lainnya menilai hafalannya kurang kuat bila menyendiri."
  },
+ "Abdullah bin Salam": {
+  "ar": "عَبْدُ اللَّهِ بْنُ سَلَامٍ",
+  "w": "w. 43 H",
+  "ket": "Abu Yusuf 'Abdullah bin Salam bin al-Harits al-Isra'ili al-Anshari radhiyallahu 'anhu, sahabat mulia yang dahulu menjadi pemuka ulama Yahudi Bani Qainuqa' lalu segera memeluk Islam setibanya Rasulullah ﷺ di Madinah dan mendapat kabar gembira sebagai penghuni surga. Ia meriwayatkan penjelasan tentang saat mustajab di pengujung sore hari Jumat."
+ },
  "Abdullah bin Umar": {
   "ar": "عَبْدُ اللَّهِ بْنُ عُمَرَ",
   "w": "w. 73 H",
@@ -103,6 +113,11 @@
   "ar": "أَبُو عَوَانَةَ الْإِسْفَرَايِينِيُّ",
   "w": "w. 316 H",
   "ket": "Ya'qub bin Ishaq bin Ibrahim al-Isfarayini an-Naisaburi, al-hafizh besar bermadzhab Syafi'i dan penyusun kitab al-Musnad al-Mustakhraj 'ala Shahih Muslim yang masyhur dengan sebutan Shahih Abi 'Awanah."
+ },
+ "Abu 'Ubaidah bin 'Abdillah bin Mas'ud": {
+  "ar": "أَبُو عُبَيْدَةَ بْنُ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ",
+  "w": "w. 82 H",
+  "ket": "Putra sahabat mulia Abdullah bin Mas'ud radhiyallahu 'anhu, tabi'in terpercaya (tsiqah) asal Kufah. Para kritikus hadits menilai riwayatnya dari sang ayah berstatus munqathi' karena ia masih sangat kecil saat ayahnya wafat sehingga tidak sempat mendengar langsung darinya."
  },
  "Abu 'Ubaidah bin al-Jarrah": {
   "ar": "أَبُو عُبَيْدَةَ بْنُ الْجَرَّاحِ",
@@ -159,10 +174,20 @@
   "w": "w. 65 H",
   "ket": "Nadhlah bin 'Ubaid al-Aslami radhiyallahu 'anhu, sahabat Nabi ﷺ yang memeluk Islam sebelum Fathu Makkah, ikut serta dalam sejumlah peperangan, lalu menetap di Bashrah hingga wafat di Khurasan. Haditsnya menjadi salah satu rujukan utama mengenai praktik waktu-waktu shalat Rasulullah ﷺ."
  },
+ "Abu Burdah bin Abi Musa": {
+  "ar": "أَبُو بُرْدَةَ بْنُ أَبِي مُوسَى الْأَشْعَرِيُّ",
+  "w": "w. 103/104 H",
+  "ket": "Abu Burdah 'Amir (atau al-Harits) bin 'Abdillah bin Qais al-Asy'ari, ulama tabi'in terpercaya (tsiqah) dan hakim (qadhi) Kufah, putra sahabat besar Abu Musa al-Asy'ari radhiyallahu 'anhu. Namanya masyhur dalam riwayat penentuan waktu mustajab hari Jumat antara duduknya imam hingga selesainya shalat."
+ },
  "Abu Dawud": {
   "ar": "أَبُو دَاوُدَ السِّجِسْتَانِيُّ",
   "w": "202–275 H",
   "ket": "Sulaiman bin al-Asy'ats as-Sijistani, penyusun kitab Sunan Abi Dawud yang menjadi rujukan utama hadits-hadits hukum fikih dan salah satu Kutub as-Sittah."
+ },
+ "Abu Dawud al-Hafari": {
+  "ar": "أَبُو دَاوُدَ الْحَفَرِيُّ",
+  "w": "w. 203 H",
+  "ket": "'Umar bin Sa'd al-Hafari al-Kufi, perawi hadits dan ahli ibadah Kufah yang terpercaya (tsiqah 'abid), banyak meriwayatkan dari Sufyan ats-Tsauri."
  },
  "Abu Dzar al-Ghifari": {
   "ar": "أبو ذر الغفاري",
@@ -193,6 +218,11 @@
   "ar": "أَبُو إِسْحَاقَ السَّبِيعِيُّ",
   "w": "33–127 H",
   "ket": "'Amr bin 'Abdillah al-Hamdani as-Sabi'i al-Kufi, tabi'in senior dan imam hadits terkemuka di Kufah yang banyak meriwayatkan dari para sahabat dan murid-murid Ibnu Mas'ud. Para kritikus hadits mencatat ia sempat mengalami ikhtilath pada usia senja serta melakukan tadlis pada sebagian riwayatnya."
+ },
+ "Abu Ja'far ar-Razi": {
+  "ar": "أبو جعفر الرازي (عيسى بن ماهان)",
+  "w": "±160 H",
+  "ket": "Perawi hadits asal Rayy (Iran); dinilai shaduq namun lemah hafalannya oleh sebagian pakar hadits, menjadi poros perdebatan sanad hadits qunut Subuh terus-menerus."
  },
  "Abu Jahm bin Hudzaifah": {
   "ar": "أَبُو جَهْمِ بْنُ حُذَيْفَةَ الْعَدَوِيُّ",
@@ -229,10 +259,20 @@
   "w": "w. 42/44 H",
   "ket": "'Abdullah bin Qais al-Asy'ari radhiyallahu 'anhu, sahabat mulia asal Yaman yang dikenal sangat merdu bacaan Al-Qur'annya, ahli fikih dan qadhi terkemuka yang pernah diutus ke Yaman serta menjabat gubernur Bashrah dan Kufah."
  },
+ "Abu Nu'aim al-Ashbahani": {
+  "ar": "أَبُو نُعَيْمٍ الْأَصْبَهَانِيُّ",
+  "w": "336–430 H",
+  "ket": "Ahmad bin 'Abdillah bin Ahmad al-Ashbahani, al-hafizh besar ahli hadits dan sejarah dari Isfahan. Karyanya antara lain Hilyat al-Auliya' dan al-Musnad al-Mustakhraj 'ala Shahih Muslim yang kerap dirujuk dalam takhrij hadits."
+ },
  "Abu Qatadah": {
   "ar": "أَبُو قَتَادَةَ الْأَنْصَارِيُّ",
   "w": "w. 54 H",
   "ket": "Al-Harits bin Rib'i al-Anshari al-Khazraji radhiyallahu 'anhu, sahabat mulia bergelar 'Faris Rasulillah' (penunggang kuda Rasulullah ﷺ). Ikut serta dalam Perang Uhud dan peperangan sesudahnya."
+ },
+ "Abu Qilabah": {
+  "ar": "أَبُو قِلَابَةَ الْجَرْمِيُّ",
+  "w": "w. 104 H",
+  "ket": "'Abdullah bin Zaid bin 'Amr al-Jarmi al-Bashri, tabi'in besar dan ahli fikih terpercaya dari Bashrah yang banyak meriwayatkan sifat shalat dari Malik bin al-Huwairits."
  },
  "Abu Sa'id al-Khudri": {
   "ar": "أَبُو سَعِيدٍ الْخُدْرِيُّ",
@@ -324,6 +364,11 @@
   "w": "88–157 H",
   "ket": "Abu 'Amr Abdurrahman bin 'Amr al-Auza'i, imam besar ahli fikih dan hadits penduduk Syam pada abad ke-2 Hijriah."
  },
+ "al-Azhari": {
+  "ar": "أَبُو مَنْصُورٍ الْأَزْهَرِيُّ",
+  "w": "282–370 H",
+  "ket": "Abu Manshur Muhammad bin Ahmad al-Azhari al-Harawi, imam besar bahasa Arab dan leksikografi asal Herat, penulis kamus monumental Tahdzib al-Lughah dan az-Zahir fi Gharib Alfazh asy-Syafi'i yang sering dirujuk para pensyarah hadits hukum."
+ },
  "al-Baghawi": {
   "ar": "أبو محمد الحسين بن مسعود البغوي",
   "w": "516 H",
@@ -368,6 +413,11 @@
   "ar": "نُورُ الدِّينِ الْهَيْثَمِيُّ",
   "w": "735–807 H",
   "ket": "Nuruddin Abul Hasan 'Ali bin Abi Bakr al-Haitsami al-Mishri, al-hafizh besar bermadzhab Syafi'i dan murid utama al-Hafizh al-'Iraqi. Karya monumentalnya ialah Majma' az-Zawa'id wa Manba' al-Fawa'id."
+ },
+ "al-Hakam bin Hazn": {
+  "ar": "الْحَكَمُ بْنُ حَزْنٍ الْكُلَفِيُّ",
+  "w": "w. abad 1 H",
+  "ket": "Al-Hakam bin Hazn al-Kulafi radhiyallahu 'anhu, sahabat Nabi ﷺ dari kabilah Bani Kulaf yang datang sebagai utusan menemui Rasulullah ﷺ di Madinah. Ia meriwayatkan hadits hasan bahwa Rasulullah ﷺ berdiri berkhutbah Jumat seraya bertumpu pada tongkat atau busur."
  },
  "al-Hakim": {
   "ar": "الْحَاكِمُ النَّيْسَابُورِيُّ",
@@ -439,6 +489,11 @@
   "w": "364–450 H",
   "ket": "Abul Hasan 'Ali bin Muhammad bin Habib al-Mawardi al-Bashri, hakim agung (Aqdhal Qudhat) dan faqih terkemuka madzhab Syafi'i. Karya utamanya ialah al-Hawi al-Kabir dan al-Ahkam as-Sulthaniyyah."
  },
+ "al-Maziri": {
+  "ar": "أبو عبد الله محمد بن علي المازري",
+  "w": "w. 536 H",
+  "ket": "Imam besar madzhab Maliki, ahli hadits dan ushul fiqh dari Sisilia–Mahdiyyah, pengarang al-Mu'lim bi Fawa'id Muslim yang menjadi rujukan utama pensyarah Shahih Muslim sesudahnya."
+ },
  "al-Miqdad bin al-Aswad": {
   "ar": "المقداد بن الأسود",
   "w": "w. 33 H",
@@ -499,6 +554,11 @@
   "w": "w. 62 H",
   "ket": "Abu Syibl 'Alqamah bin Qais bin 'Abdillah an-Nakha'i al-Kufi, tabi'in besar, faqih, dan murid paling utama Abdullah bin Mas'ud radhiyallahu 'anhu yang dikenal sangat mirip akhlak dan petunjuk ibadahnya dengan sang guru."
  },
+ "'Alqamah bin Wa'il": {
+  "ar": "علقمة بن وائل بن حجر",
+  "w": "sekitar 115 H",
+  "ket": "Tabi'in tsiqah dari Kufah, putra sahabat Wa'il bin Hujr yang banyak meriwayatkan tata cara shalat Nabi dari ayahnya"
+ },
  "'Amir bin Rabi'ah": {
   "ar": "عَامِرُ بْنُ رَبِيعَةَ الْعَنَزِيُّ",
   "w": "w. ~32/35 H",
@@ -544,20 +604,50 @@
   "w": "631–676 H",
   "ket": "Yahya bin Syaraf an-Nawawi ad-Dimasyqi, penghimpun dan pentahqiq besar madzhab Syafi'i sekaligus ahli hadits. Penulis al-Majmu', Minhaj ath-Thalibin, Syarh Shahih Muslim, dan Riyadh ash-Shalihin."
  },
+ "an-Nu'man bin Abi 'Ayyasy": {
+  "ar": "النُّعْمَانُ بْنُ أَبِي عَيَّاشٍ الزُّرَقِيُّ",
+  "w": "w. awal abad ke-2 H",
+  "ket": "An-Nu'man bin Abi 'Ayyasy az-Zuraqi al-Anshari al-Madani, tabi'in Madinah yang terpercaya (tsiqah) dan banyak meriwayatkan dari sejumlah sahabat Nabi ﷺ."
+ },
+ "an-Nu'man bin Basyir": {
+  "ar": "النُّعْمَانُ بْنُ بَشِيرٍ الْأَنْصَارِيُّ",
+  "w": "2–65 H",
+  "ket": "Abu 'Abdillah an-Nu'man bin Basyir bin Sa'd al-Khazraji al-Anshari radhiyallahu 'anhuma, bayi pertama yang lahir di kalangan Anshar setelah hijrah ke Madinah. Ia dikenal fasih berkhutbah, pernah menjabat gubernur Kufah dan Hims, serta meriwayatkan hadits bacaan Surah al-A'la dan al-Ghasyiyah pada shalat Jumat dan dua hari raya."
+ },
  "Anas bin Malik": {
   "ar": "أَنَسُ بْنُ مَالِكٍ",
   "w": "10 SH–93 H",
   "ket": "Abu Hamzah Anas bin Malik al-Anshari an-Najjari radhiyallahu 'anhu. Pelayan setia Rasulullah ﷺ selama sepuluh tahun sejak hijrah ke Madinah, meriwayatkan lebih dari 2.200 hadits, dan menjadi sahabat terakhir yang wafat di Bashrah."
+ },
+ "ar-Rabi' bin Anas": {
+  "ar": "الربيع بن أنس البكري الخراساني",
+  "w": "139 H",
+  "ket": "Perawi hadits dan ahli tafsir dari generasi tabi'in kecil yang meriwayatkan dari Anas bin Malik; dinilai shaduq dengan beberapa catatan oleh sebagian kritikus hadits."
  },
  "ar-Rafi'i": {
   "ar": "الإِمَامُ الرَّافِعِيُّ",
   "w": "555–623 H",
   "ket": "Abu al-Qasim 'Abdul Karim bin Muhammad ar-Rafi'i al-Qazwini, salah seorang dari dua Syaikhain (bersama Imam an-Nawawi) pentahqiq utama madzhab Syafi'i. Karya monumentalnya Fath al-'Aziz (asy-Syarh al-Kabir) menjadi sumber takhrij al-Badr al-Munir dan at-Talkhish al-Habir."
  },
+ "ar-Ruyani": {
+  "ar": "أبو المحاسن عبد الواحد بن إسماعيل الروياني",
+  "w": "502 H",
+  "ket": "Ulama terkemuka madzhab Syafi'i, pengarang Bahr al-Madzhab dan Hilyat al-Mu'min"
+ },
  "as-Sa'ib bin Khallad": {
   "ar": "السَّائِبُ بْنُ خَلَّادٍ الْأَنْصَارِيُّ",
   "w": "w. ~91 H",
   "ket": "Abu Sahlah as-Sa'ib bin Khallad bin Suwaid al-Khazraji al-Anshari radhiyallahu 'anhu, sahabat muda yang pernah menjabat gubernur Yaman pada masa Mu'awiyah. Ia meriwayatkan hadits masyhur tentang larangan Nabi ﷺ terhadap seorang imam yang meludah ke arah kiblat saat shalat."
+ },
+ "as-Sa'ib bin Yazid": {
+  "ar": "السَّائِبُ بْنُ يَزِيدَ الْكِنْدِيُّ",
+  "w": "3–91 H",
+  "ket": "Abu 'Abdillah (atau Abu Yazid) as-Sa'ib bin Yazid bin Sa'id al-Kindi al-Madani radhiyallahu 'anhu, sahabat muda yang sempat diajak berhaji Wada' oleh ayahnya pada usia tujuh tahun dan termasuk sahabat terakhir yang wafat di Madinah. Ia meriwayatkan larangan menyambung shalat Jumat langsung dengan shalat lain tanpa dipisah pembicaraan atau berpindah tempat."
+ },
+ "as-Sarakhsi": {
+  "ar": "شمس الأئمة السرخسي",
+  "w": "483 H",
+  "ket": "Ulama besar dan ahli ushul madzhab Hanafi, pengarang kitab al-Mabsuth"
  },
  "as-Suyuthi": {
   "ar": "جَلَالُ الدِّينِ السُّيُوطِيُّ",
@@ -569,6 +659,16 @@
   "w": "1099–1182 H",
   "ket": "Muhammad bin Isma'il al-Amir ash-Shan'ani, ulama hadits dan mujtahid besar asal Yaman, penulis Subul as-Salam Syarh Bulugh al-Maram yang menjadi syarah paling masyhur bagi kitab ini."
  },
+ "'Ashim al-Ahwal": {
+  "ar": "عاصم بن سليمان الأحول",
+  "w": "142 H",
+  "ket": "Tabi'in tsiqah dan hakim di al-Mada'in asal Bashrah; banyak meriwayatkan hadits dari Anas bin Malik, termasuk rincian kisah qunut nazilah dalam Shahih al-Bukhari."
+ },
+ "'Ashim bin Kulaib": {
+  "ar": "عَاصِمُ بْنُ كُلَيْبٍ الْجَرْمِيُّ",
+  "w": "w. 137 H",
+  "ket": "'Ashim bin Kulaib bin Syihab al-Jarmi al-Kufi, perawi shaduq dari Kufah yang banyak meriwayatkan hadits sifat shalat Nabi ﷺ melalui ayahnya dari Wa'il bin Hujr."
+ },
  "Asma' binti 'Umais": {
   "ar": "أَسْمَاءُ بِنْتُ عُمَيْسٍ",
   "w": "w. sekitar 38–40 H",
@@ -578,6 +678,11 @@
   "ar": "أَسْمَاءُ بِنْتُ أَبِي بَكْرٍ الصِّدِّيقِ",
   "w": "w. 73 H",
   "ket": "Asma' binti Abu Bakar ash-Shiddiq radhiyallahu 'anhuma, bergelar Dzat an-Nithaqain dan ibunda Abdullah bin az-Zubair. Termasuk generasi awal yang masuk Islam di Makkah, wafat pada usia seratus tahun dengan akal yang tetap jernih."
+ },
+ "Asy'ats bin Sawwar": {
+  "ar": "أَشْعَثُ بْنُ سَوَّارٍ الْكِنْدِيُّ",
+  "w": "w. 136 H",
+  "ket": "Abu 'Abdillah Asy'ats bin Sawwar al-Kindi al-Kufi (dikenal pula dengan nisbah al-Humrani atau an-Najjar), mantan qadhi al-Ahwaz dan perawi hadits asal Kufah. Para imam jarh wa ta'dil seperti Imam Ahmad, an-Nasa'i, dan Ibnu Hajar menilai hafalannya lemah sehingga penyendiriannya dalam menambahkan lafaz tasyahhud sesudah sujud sahwi dinilai syadz."
  },
  "asy-Sya'bi": {
   "ar": "عَامِرُ بْنُ شَرَاحِيلَ الشَّعْبِيُّ",
@@ -643,6 +748,11 @@
   "ar": "ابْنُ شِهَابٍ الزُّهْرِيُّ",
   "w": "58–124 H",
   "ket": "Abu Bakr Muhammad bin Muslim bin Syihab az-Zuhri al-Madani, imam besar generasi tabi'in junior, ahli hadits dan fikih Madinah yang menjadi pelopor pembukuan hadits secara resmi atas perintah Khalifah Umar bin 'Abdil 'Aziz."
+ },
+ "Basyir bin Sa'd": {
+  "ar": "بَشِيرُ بْنُ سَعْدٍ الْأَنْصَارِيُّ",
+  "w": "w. 12 H",
+  "ket": "Abu an-Nu'man Basyir bin Sa'd bin Tsa'labah al-Anshari al-Khazraji radhiyallahu 'anhu, ayah dari an-Nu'man bin Basyir. Ia ikut Bai'at al-'Aqabah kedua, Perang Badar, Uhud, serta peperangan sesudahnya, dan gugur syahid di 'Ain at-Tamr pada masa Khalifah Abu Bakar."
  },
  "Bilal bin Rabah": {
   "ar": "بِلَالُ بْنُ رَبَاحٍ الْحَبَشِيُّ",
@@ -739,6 +849,11 @@
   "w": "w. ~75 H",
   "ket": "Tabi'in tsiqah dan maula (bekas sahaya yang dimerdekakan) Khalifah Utsman bin 'Affan radhiyallahu 'anhu. Menjadi perawi utama hadits tata cara wudhu lengkap yang dipraktikkan Utsman."
  },
+ "Husyaim bin Basyir": {
+  "ar": "هُشَيْمُ بْنُ بَشِيرٍ الْوَاسِطِيُّ",
+  "w": "104–183 H",
+  "ket": "Abu Mu'awiyah Husyaim bin Basyir as-Sulami al-Wasithi, imam hadits dan ahli fikih yang terpercaya (tsiqah tsabt), namun dikenal banyak melakukan tadlis dan irsal tersembunyi sehingga para ahli hadits meneliti ketegasan pendengarannya."
+ },
  "Ibnu 'Abbas": {
   "ar": "عَبْدُ اللهِ بْنُ عَبَّاسٍ",
   "w": "w. 68 H",
@@ -774,10 +889,20 @@
   "w": "3 SH–68 H",
   "ket": "Abdullah bin al-'Abbas bin 'Abdil Muththalib radhiyallahu 'anhuma, sepupu Rasulullah ﷺ yang bergelar 'Habr al-Ummah' dan 'Turjuman Al-Qur'an'. Didoakan langsung oleh Nabi ﷺ agar dikaruniai kefaqihan dalam agama dan ilmu takwil."
  },
+ "Ibnu Abi Hatim": {
+  "ar": "أَبُو مُحَمَّدٍ عَبْدُ الرَّحْمَنِ بْنُ أَبِي حَاتِمٍ الرَّازِيُّ",
+  "w": "w. 327 H",
+  "ket": "Imam ahli hadits, jarh wa ta'dil, dan tafsir dari Rayy; putra Abu Hatim ar-Razi serta penyusun kitab al-Jarh wa at-Ta'dil dan 'Ilal al-Hadits."
+ },
  "Ibnu Abi Jamrah": {
   "ar": "ابْنُ أَبِي جَمْرَةَ",
   "w": "699 H",
   "ket": "Abu Muhammad 'Abdullah bin Sa'd bin Abi Jamrah al-Azdi al-Andalusi, ulama hadits bermadzhab Maliki yang menyusun ringkasan Shahih al-Bukhari berjudul Jam' an-Nihayah beserta syarahnya Bahjat an-Nufus."
+ },
+ "Ibnu Abi Laila": {
+  "ar": "محمد بن عبد الرحمن بن أبي ليلى الأنصاري",
+  "w": "w. 148 H",
+  "ket": "Faqih dan hakim (qadhi) besar kota Kufah dari generasi tabi'ut tabi'in, sezaman dengan Imam Abu Hanifah dan memiliki banyak pilihan fikih tersendiri yang masyhur dalam kitab-kitab perbandingan madzhab."
  },
  "Ibnu Abi Syaibah": {
   "ar": "ابْنُ أَبِي شَيْبَةَ",
@@ -904,6 +1029,11 @@
   "w": "223–311 H",
   "ket": "Abu Bakr Muhammad bin Ishaq bin Khuzaimah an-Naisaburi, digelari Imam al-A'immah, ahli hadits dan faqih Syafi'i penyusun Shahih Ibni Khuzaimah."
  },
+ "Ibnu Lahi'ah": {
+  "ar": "عَبْدُ اللَّهِ بْنُ لَهِيعَةَ",
+  "w": "97–174 H",
+  "ket": "Abu Abdirrahman Abdullah bin Lahi'ah al-Hadhrami al-Mishri, qadhi dan ahli hadits negeri Mesir. Awalnya perawi yang jujur, namun hafalannya melemah setelah kitab-kitabnya terbakar pada tahun 170 H sehingga jumhur kritikus hadits melemahkan riwayatnya kecuali melalui perawi awal tertentu."
+ },
  "Ibnu Majah": {
   "ar": "ابْنُ مَاجَهْ",
   "w": "209–273 H",
@@ -1029,6 +1159,21 @@
   "w": "w. 57/59 H",
   "ket": "Abu Muhammad Jubair bin Muth'im bin 'Adi al-Qurasyi an-Naufali radhiyallahu 'anhu, sahabat terkemuka Quraisy yang alim tentang nasab Arab dan masuk Islam sebelum Fathu Makkah. Haditsnya menjadi dalil utama kebolehan thawaf dan shalat di Baitullah pada waktu mana pun."
  },
+ "Ka'b bin 'Ujrah": {
+  "ar": "كَعْبُ بْنُ عُجْرَةَ الْأَنْصَارِيُّ",
+  "w": "w. 52 H",
+  "ket": "Abu Muhammad Ka'b bin 'Ujrah al-Balawi, sekutu kaum Anshar radhiyallahu 'anhu. Sahabat peserta Bai'at ar-Ridhwan yang menjadi sebab turunnya ayat fidyah ihram (QS. Al-Baqarah: 196) dan perawi utama hadits shalawat Ibrahimiyah dalam Shahih al-Bukhari dan Muslim."
+ },
+ "Ka'b bin Malik": {
+  "ar": "كَعْبُ بْنُ مَالِكٍ الْأَنْصَارِيُّ",
+  "w": "w. 50 H",
+  "ket": "Abu Abdillah Ka'b bin Malik al-Khazraji al-Anshari radhiyallahu 'anhu, sahabat mulia peserta Baiat Aqabah Kedua, penyair Rasulullah ﷺ, dan salah satu dari tiga sahabat yang kisahnya diabadikan dalam penerimaan taubat pada Perang Tabuk."
+ },
+ "Kamil bin al-'Ala'": {
+  "ar": "كَامِلُ بْنُ الْعَلَاءِ التَّمِيمِيُّ",
+  "w": "w. ~160 H",
+  "ket": "Kamil Abu al-'Ala' at-Tamimi as-Sa'di al-Kufi, perawi hadits Kufah yang diperselisihkan para kritikus hadits; pendapat yang kuat menilainya jujur dan berstatus hasan al-hadits."
+ },
  "Khabbab bin al-Aratt": {
   "ar": "خَبَّابُ بْنُ الْأَرَتِّ",
   "w": "w. 37 H",
@@ -1114,6 +1259,11 @@
   "w": "85–151 H",
   "ket": "Abu Bakr Muhammad bin Ishaq bin Yasar al-Madani, imam perintis ilmu sirah dan maghazi Nabi ﷺ. Dalam ilmu hadits ia berstatus shaduq (jujur), namun dikenal melakukan tadlis sehingga riwayatnya baru diterima para kritikus apabila ia menegaskan mendengar langsung (tashrih bis-sama')."
  },
+ "Muhammad bin Katsir al-Mishshishi": {
+  "ar": "مُحَمَّدُ بْنُ كَثِيرٍ الْمِصِّيصِيُّ",
+  "w": "w. 216 H",
+  "ket": "Abu Yusuf Muhammad bin Katsir ash-Shan'ani al-Mishshishi, perawi hadits yang bermukim di al-Mishshishah (Syam). Para kritikus hadits seperti Imam Ahmad, al-Bukhari, dan Abu Hatim menilainya lemah dan mencatat banyak kekeliruan pada riwayatnya, khususnya ketika meriwayatkan dari al-Auza'i."
+ },
  "Muhammad bin Nashr al-Marwazi": {
   "ar": "مُحَمَّدُ بْنُ نَصْرٍ الْمَرْوَزِيُّ",
   "w": "202–294 H",
@@ -1123,6 +1273,11 @@
   "ar": "مُحَمَّدُ بْنُ سِيرِينَ",
   "w": "33–110 H",
   "ket": "Abu Bakr Muhammad bin Sirin al-Bashri, tabi'in senior, imam hadits, dan faqih terkemuka di Bashrah yang dikenal sangat wara' dan teliti dalam meriwayatkan hadits."
+ },
+ "Muhammad bin Yahya adz-Dzuhli": {
+  "ar": "مُحَمَّدُ بْنُ يَحْيَى الذُّهْلِيُّ",
+  "w": "172–258 H",
+  "ket": "Abu Abdillah Muhammad bin Yahya adz-Dzuhli an-Naisaburi, imam hadits terkemuka di Khurasan, kritikus sanad yang luas ilmunya, serta guru besar Imam al-Bukhari, Muslim, Abu Dawud, at-Tirmidzi, an-Nasa'i, dan Ibnu Majah."
  },
  "Mujahid bin Jabr": {
   "ar": "مُجَاهِدُ بْنُ جَبْرٍ الْمَكِّيُّ",
@@ -1174,6 +1329,11 @@
   "w": "61–117/118 H",
   "ket": "Abu al-Khaththab Qatadah bin Di'amah as-Sadusi al-Bashri, tabi'in hafizh besar, ahli tafsir, dan ahli fikih asal Bashrah yang terkenal kuat hafalannya dan banyak meriwayatkan dari Anas bin Malik serta tabi'in senior."
  },
+ "Rabi'ah ar-Ra'y": {
+  "ar": "رَبِيعَةُ بْنُ أَبِي عَبْدِ الرَّحْمَنِ",
+  "w": "w. 136 H",
+  "ket": "Abu 'Utsman Rabi'ah bin Abi 'Abdirrahman Farrukh at-Taimi al-Madani, dikenal dengan gelar Rabi'ah ar-Ra'y. Ia adalah faqih besar penduduk Madinah dari generasi tabi'in junior sekaligus salah seorang guru utama Imam Malik bin Anas."
+ },
  "Rabi'ah bin Ka'b al-Aslami": {
   "ar": "رَبِيعَةُ بْنُ كَعْبٍ الْأَسْلَمِيُّ",
   "w": "w. 63 H",
@@ -1193,6 +1353,11 @@
   "ar": "رفيدة الأسلمية",
   "w": "abad ke-1 H",
   "ket": "Sahabiyah dari Bani Aslam yang mahir mengobati orang sakit dan terluka; mendirikan tenda perawatan di Masjid Nabawi atas izin Nabi ﷺ untuk merawat kaum muslimin yang terluka."
+ },
+ "Sa'd bin 'Ubadah": {
+  "ar": "سَعْدُ بْنُ عُبَادَةَ الْأَنْصَارِيُّ",
+  "w": "w. 15 H",
+  "ket": "Abu Tsabit Sa'd bin 'Ubadah bin Dulaim al-Khazraji radhiyallahu 'anhu, pemimpin besar kabilah Khazraj di Madinah, salah seorang naqib (wakil suku) pada Bai'at al-'Aqabah kedua, dan dikenal amat dermawan terhadap kaum muslimin."
  },
  "Sa'd bin Abi Waqqash": {
   "ar": "سَعْدُ بْنُ أَبِي وَقَّاصٍ الزُّهْرِيُّ",
@@ -1249,6 +1414,16 @@
   "w": "w. 91 H",
   "ket": "Abu al-'Abbas Sahl bin Sa'd bin Malik as-Sa'idi al-Anshari radhiyallahu 'anhuma, sahabat mulia penduduk Madinah yang berumur panjang hingga menjadi sahabat terakhir yang wafat di Madinah dan banyak meriwayatkan hadits shalat serta adab."
  },
+ "Sahnun": {
+  "ar": "سَحْنُونُ بْنُ سَعِيدٍ التَّنُوخِيُّ",
+  "w": "160–240 H",
+  "ket": "Abu Sa'id 'Abdus-Salam bin Sa'id at-Tanukhi al-Qairawani, masyhur dengan gelar Sahnun. Qadhi besar Qairawan dan tokoh utama penyebar madzhab Maliki di Afrika Utara sekaligus penghimpun kitab induk al-Mudawwanah al-Kubra dari Ibnu al-Qasim."
+ },
+ "Salamah bin al-Akwa'": {
+  "ar": "سَلَمَةُ بْنُ الْأَكْوَعِ الْأَسْلَمِيُّ",
+  "w": "w. 74 H",
+  "ket": "Abu Muslim (atau Abu 'Amir) Salamah bin 'Amr bin al-Akwa' al-Aslami radhiyallahu 'anhu, sahabat mulia peserta Bai'at ar-Ridhwan yang masyhur karena keberaniannya, kepiawaian memanah, dan kecepatannya berlari. Ia meriwayatkan hadits shahih tentang penyegeraan waktu shalat Jumat bersama Rasulullah ﷺ sesudah tergelincir matahari."
+ },
  "Salamah bin al-Muhabbiq": {
   "ar": "سَلَمَةُ بْنُ الْمُحَبِّقِ",
   "w": "w. ~40 H",
@@ -1278,6 +1453,11 @@
   "ar": "صَفْوَانُ بْنُ عَسَّالٍ",
   "w": "w. abad 1 H",
   "ket": "Shafwan bin 'Assal al-Muradi radhiyallahu 'anhu, sahabat mulia yang ikut berperang bersama Rasulullah ﷺ sebanyak dua belas kali dan kemudian menetap di Kufah."
+ },
+ "Shalahuddin al-'Ala'i": {
+  "ar": "صَلَاحُ الدِّينِ الْعَلَائِيُّ",
+  "w": "694–761 H",
+  "ket": "Abu Sa'id Khalil bin Kaikaldi al-'Ala'i ad-Dimasyqi asy-Syafi'i, al-hafizh besar ahli hadits, fikih, dan ushul fiqh yang wafat di Baitul Maqdis. Ia menulis kitab Jami' at-Tahshil fi Ahkam al-Marasil serta menyusun risalah khusus yang menghimpun dan membedah seluruh jalur hadits Dzul Yadain."
  },
  "Shuhaib ar-Rumi": {
   "ar": "صُهَيْبُ بْنُ سِنَانٍ الرُّومِيُّ",
@@ -1324,6 +1504,11 @@
   "w": "w. 100/112 H",
   "ket": "Tabi'in asal Syam yang banyak meriwayatkan hadits dari para sahabat. Meski dikenal tekun beribadah, para ahli kritik hadits (jarh wa ta'dil) banyak menilai hafalannya lemah dan sering terjadi kekeliruan sehingga riwayat yang bersandar kepadanya sendirian dinilai dha'if."
  },
+ "Syarik bin 'Abdillah an-Nakha'i": {
+  "ar": "شَرِيكُ بْنُ عَبْدِ اللهِ النَّخَعِيُّ",
+  "w": "w. 177 H",
+  "ket": "Abu 'Abdillah Syarik bin 'Abdillah an-Nakha'i al-Kufi, hakim (qadhi) Kufah dan ahli fikih-hadits dari generasi atba'ut-tabi'in; dinilai jujur (shaduq), tetapi hafalannya banyak berubah setelah menjabat qadhi sehingga para ahli hadits melemahkan riwayat yang ia sendirian membawanya."
+ },
  "Syu'bah bin al-Hajjaj": {
   "ar": "شعبة بن الحجاج",
   "w": "160 H",
@@ -1344,6 +1529,21 @@
   "w": "w. abad 1 H",
   "ket": "Thalq bin 'Ali al-Hanafi al-Yamami radhiyallahu 'anhu, sahabat dari Yamamah yang datang ke Madinah pada awal hijrah ketika Rasulullah ﷺ membangun Masjid Nabawi. Riwayatnya tentang hukum menyentuh kemaluan menjadi dalil pembanding utama dalam bab pembatal wudhu."
  },
+ "Thariq bin Asyyam al-Asyja'i": {
+  "ar": "طارق بن أشيم الأشجعي",
+  "w": "abad 1 H",
+  "ket": "Sahabat Nabi ﷺ yang tinggal di Kufah, ayah dari tabi'in Sa'd bin Thariq (Abu Malik al-Asyja'i); menyaksikan shalat di belakang Rasulullah ﷺ dan empat Khulafaur Rasyidin."
+ },
+ "Thariq bin Syihab": {
+  "ar": "طَارِقُ بْنُ شِهَابٍ الْأَحْمَسِيُّ",
+  "w": "w. 82/83 H",
+  "ket": "Abu 'Abdillah Thariq bin Syihab al-Bajali al-Ahmasi radhiyallahu 'anhu, sahabat Nabi ﷺ yang sempat melihat Rasulullah ﷺ dan ikut berjihad sejak masa Abu Bakar serta Umar, lalu menetap di Kufah. Karena tidak mendengar langsung dari Nabi ﷺ, riwayatnya tentang kewajiban Jumat dan empat golongan yang dikecualikan dikategorikan para ahli hadits sebagai mursal shahabi yang sahih."
+ },
+ "Thawus bin Kaisan": {
+  "ar": "طَاوُسُ بْنُ كَيْسَانَ الْيَمَانِيُّ",
+  "w": "33–106 H",
+  "ket": "Abu Abdirrahman Thawus bin Kaisan al-Yamani al-Himyari, tabi'in senior, ahli fikih, dan ahli ibadah terkemuka di Yaman yang banyak menimba ilmu dari Ibnu 'Abbas, Aisyah, dan Abu Hurairah serta menjadi perawi utama tasyahhud Ibnu 'Abbas."
+ },
  "Tsauban": {
   "ar": "ثَوْبَانُ مَوْلَى رَسُولِ اللَّهِ ﷺ",
   "w": "w. 54 H",
@@ -1358,6 +1558,11 @@
   "ar": "عُبَادَةُ بْنُ الصَّامِتِ الْأَنْصَارِيُّ",
   "w": "w. 34 H",
   "ket": "Abu al-Walid 'Ubadah bin ash-Shamit al-Khazraji al-Anshari radhiyallahu 'anhu, salah seorang naqib (wakil kaum) pada Bai'at 'Aqabah, peserta Perang Badar, pengajar Al-Qur'an di Shuffah, serta qadhi pertama di Palestina. Haditsnya menjadi dalil pokok mengenai wajibnya membaca Surah al-Fatihah dalam shalat."
+ },
+ "'Ubaidullah bin 'Umar al-'Umari": {
+  "ar": "عُبَيْدُ اللهِ بْنُ عُمَرَ الْعُمَرِيُّ",
+  "w": "w. 147 H",
+  "ket": "Abu 'Utsman 'Ubaidullah bin 'Umar bin Hafsh bin 'Ashim bin 'Umar bin al-Khaththab al-Madani, imam hadits terpercaya (tsiqah tsabt) dari Madinah sekaligus salah seorang murid paling utama Nafi' maula Ibnu 'Umar."
  },
  "Ubay bin 'Umarah": {
   "ar": "أُبَيُّ بْنُ عُمَارَةَ",
@@ -1398,6 +1603,11 @@
   "ar": "أُمُّ حَبِيبَةَ بِنْتُ جَحْشٍ",
   "w": "w. abad 1 H",
   "ket": "Ummu Habibah binti Jahsy al-Asadiyyah radhiyallahu 'anha, saudari Ummul Mukminin Zainab binti Jahsy dan istri Abdurrahman bin 'Auf radhiyallahu 'anhu. Kisahnya mengalami istihadhah selama tujuh tahun melahirkan kaidah fikih kembali kepada kebiasaan haid ('adah)."
+ },
+ "Ummu Hisyam binti Haritsah": {
+  "ar": "أُمُّ هِشَامٍ بِنْتُ حَارِثَةَ الْأَنْصَارِيَّةُ",
+  "w": "w. abad 1 H",
+  "ket": "Ummu Hisyam binti Haritsah bin an-Nu'man al-Anshariyyah an-Najjariyyah radhiyallahu 'anha, sahabiyah mulia dari kalangan Anshar yang ikut serta dalam Bai'at ar-Ridhwan. Ia masyhur meriwayatkan bahwa dirinya menghafal Surah Qaf langsung dari lisan Rasulullah ﷺ ketika beliau membacanya di atas mimbar pada khutbah Jumat."
  },
  "Ummu Salamah": {
   "ar": "أُمُّ سَلَمَةَ",
@@ -1474,6 +1684,11 @@
   "w": "w. 198 H",
   "ket": "Imam ahli jarh wa ta'dil dan kritikus hadits terkemuka dari Basrah; guru Imam Ahmad, Yahya bin Ma'in, dan 'Ali bin al-Madini."
  },
+ "Yazid bin Abi Habib": {
+  "ar": "يَزِيدُ بْنُ أَبِي حَبِيبٍ الْمِصْرِيُّ",
+  "w": "53–128 H",
+  "ket": "Abu Raja' Yazid bin Abi Habib al-Azdi al-Mishri, tabi'in terpercaya sekaligus mufti dan ahli fikih pertama yang masyhur di Mesir pada masanya."
+ },
  "Yazid bin al-Aswad": {
   "ar": "يَزِيدُ بْنُ الْأَسْوَدِ السُّوَائِيُّ الْعَامِرِيُّ",
   "w": "w. abad 1 H",
@@ -1513,5 +1728,10 @@
   "ar": "زياد بن سعد الخراساني المكي",
   "w": "sekitar 145 H",
   "ket": "Perawi hadits tsiqah lagi teliti (tsabt) yang banyak meriwayatkan dari az-Zuhri dan menjadi guru Ibnu Juraij."
+ },
+ "Zufar bin al-Hudzail": {
+  "ar": "زُفَرُ بْنُ الْهُذَيْلِ الْعَنْبَرِيُّ",
+  "w": "110–158 H",
+  "ket": "Abu al-Hudzail Zufar bin al-Hudzail al-'Anbari, salah satu murid senior terkemuka Imam Abu Hanifah yang dikenal tajam dalam qiyas dan fikih; pernah menjabat qadhi di Bashrah."
  }
 }
