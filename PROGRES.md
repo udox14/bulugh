@@ -2,7 +2,7 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 14:18 WIB_
+_Diperbarui build.py, 2026-12-06 14:36 WIB_
 
 - Hadits berterjemah: **3 / 1568** · bersyarah: **3** (Tier A: 1, B: 1, C: 1)
 - `bab.json` selesai: B001

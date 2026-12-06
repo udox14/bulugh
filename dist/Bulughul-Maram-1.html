@@ -801,8 +801,8 @@ $('themeBtn').onclick=()=>{
 
 // ---------- mode baca & filter bagian ----------
 const FILTERS=[
-  ['ar','Matan'],['tr','Terjemah'],['st','Takhrij'],['mf','Kosakata'],
-  ['ex','Penjelasan'],['hk','4 Madzhab'],['is','Fawaid & Kasus'],['nt','Miskonsepsi']
+  ['ar','Matan'],['tr','Terjemah'],['mf','Kosakata'],
+  ['ex','Penjelasan'],['hk','4 Madzhab'],['is','Fawaid & Kasus'],['nt','Miskonsepsi'],['st','Takhrij']
 ];
 const MODES=[
   ['lengkap','Lengkap',FILTERS.map(f=>f[0])],
@@ -950,13 +950,13 @@ function render(i,push){
       `<h1 class="ttl">${esc(ttl)}</h1>`+meta+
       part('p-ar',isH?'Matan Hadits':'Teks Muqaddimah',`<div class="matan hadits" lang="ar" dir="rtl">${u.mt}</div>`)+
       (u.tr?part('p-tr','Terjemah',`<div class="prose tr">${u.tr}</div>`):'')+
-      (stBody?part('p-st','Status &amp; Takhrij Hadits',stBody):'')+
       (u.mf?part('p-mf','Kosakata',`<details class="mfd"><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'')+
       pr('p-ex','Konteks &amp; Alur Bab',u.sb)+
       pr('p-ex','Penjelasan &amp; Istinbath Hukum',u.ex)+
       pr('p-hk','Peta Pendapat Madzhab',u.hk)+
       pr('p-is','Fawaid &amp; Fikih Praktis',u.is)+
       (u.nt?part('p-nt','Miskonsepsi &amp; Pelurusannya',`<div class="notes prose">${u.nt}</div>`):'')+
+      (stBody?part('p-st','Status &amp; Takhrij Hadits',stBody):'')+
       (!u.tr&&!u.ex?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Saat ini tersedia matan Ibnu Hajar beserta catatan tahqiq-takhrij al-Fahl.</div></div>`:'')+
       `<p class="allhidden">Semua bagian sedang disembunyikan. Aktifkan salah satu pilihan "Tampilkan" di daftar isi.</p></article>`;
     crumb=isH?`<b>Bab ${b.bn}</b> · Hadits ${u.no}${u.title?' · '+esc(u.title):''}`:`<b>Muqaddimah Ibnu Hajar</b>`;
