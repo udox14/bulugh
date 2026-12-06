@@ -2,11 +2,11 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-06 16:52 WIB_
+_Diperbarui build.py, 2026-12-06 17:10 WIB_
 
-- Hadits berterjemah: **395 / 1568** · bersyarah: **395** (Tier A: 44, B: 139, C: 212)
+- Hadits berterjemah: **443 / 1568** · bersyarah: **443** (Tier A: 57, B: 147, C: 239)
 - `bab.json` selesai: B000, B001, B002, B003, B004, B005, B006, B007, B008, B009, B010, B011, B012, B013, B014, B015, B016, B017, B018, B019, B020, B021, B022, B023, B024, B025, B026, B027
-- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13, B016: 16, B017: 63, B018: 20, B019: 47
+- Rincian per bab: B000: 1, B001: 15, B002: 8, B003: 8, B004: 26, B005: 9, B006: 19, B007: 22, B008: 18, B009: 12, B010: 13, B011: 27, B012: 26, B013: 23, B014: 10, B015: 13, B016: 16, B017: 63, B018: 20, B019: 47, B020: 32, B021: 16
 <!-- OTOMATIS:SELESAI -->
 
 ## Status Proyek
@@ -23,5 +23,5 @@ _Diperbarui build.py, 2026-12-06 16:52 WIB_
 
 ## Posisi Terakhir & Langkah Berikutnya
 - **Muqaddimah + Kitab Thaharah TUNTAS 100% (2026-12-06)**: Bab 0 (`m0`) dan Bab 1–10 (`h1–h150`) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`).
-- **Kitab Shalat — Gelombang 3A–5A tuntas (2026-12-06)**: Bab 11–19 (`h151–h395`) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 5,0 MB; total 395/532 hadits + `m0`); seluruh 28 pembuka `bab.json` Jilid 1 (Bab 0–27) tuntas 100%.
-- Lanjutkan **Gelombang 5B**: Bab 20 (`h396–h427`, 32 hadits) + Bab 21 (`h428–h443`, 16 hadits).
+- **Kitab Shalat — Gelombang 3A–5B tuntas (2026-12-06)**: Bab 11–21 (`h151–h443`) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 1` (`dist/Bulughul-Maram-1.html`, 5,81 MB; total 443/532 hadits + `m0` + seluruh 28 `bab.json`).
+- Lanjutkan **Gelombang 6A**: Bab 22 (`h444–h473`, 30 hadits) + Bab 23 (`h474–h483`, 10 hadits), lalu gelombang final Bab 24–27 (`h484–h532`, 49 hadits).
