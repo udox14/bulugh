@@ -189,8 +189,8 @@ function openKit(kn){
   body.innerHTML=k.babs.map(bn=>{
     const bi=BAB_BY_BN[bn];if(bi==null)return'';
     const b=BAB[bi];
-    const doneC=b.u.filter(u=>u.ex).length;
-    return `<div class="kgroup" id="kg${b.bn}"><div class="khead"><a href="#b${b.bn}" data-key="b${b.bn}"><span class="kar" lang="ar">${esc(b.ar)}</span><span class="kid"><span class="pd${doneC===b.u.length&&b.u.length?' ok':''}"></span>Bab ${b.bn}${b.id?' · '+esc(b.id):''}</span><span class="kn">${b.u.length} hadits${doneC?' · '+doneC+' bersyarah':''}</span></a><button class="ktog" aria-label="Buka-tutup Bab ${b.bn}" data-b="${b.bn}">${chev}</button></div><ul class="slist">${b.u.map(u=>`<li><a href="#${u.id}" data-key="${u.id}"><span class="sl"><span class="deg-dot ${u.deg||'tq'}"></span>#${u.no}</span><span>${esc(u.title||u.tar)}</span></a></li>`).join('')}</ul></div>`;
+    const rng=b.u.length===1?`#${b.u[0].no}`:`#${b.u[0].no}–${b.u[b.u.length-1].no}`;
+    return `<div class="kgroup" id="kg${b.bn}"><div class="khead"><a href="#b${b.bn}" data-key="b${b.bn}"><span class="kar" lang="ar">${esc(b.ar)}</span><span class="kid">Bab ${b.bn}${b.id?' · '+esc(b.id):''}</span><span class="kn">${b.u.length} hadits · ${rng}</span></a><button class="ktog" aria-label="Buka-tutup Bab ${b.bn}" data-b="${b.bn}">${chev}</button></div><ul class="slist">${b.u.map(u=>`<li><a href="#${u.id}" data-key="${u.id}"><span class="sl"><span class="deg-dot ${u.deg||'tq'}"></span>#${u.no}</span><span>${esc(u.title||u.tar)}</span></a></li>`).join('')}</ul></div>`;
   }).join('');
 }
 
@@ -242,7 +242,7 @@ function render(i,push){
     const k=KITAB[x.ki];
     const babsHtml=k.babs.map(bn=>{
       const b=BAB[BAB_BY_BN[bn]];
-      const r=b.u.length?`Hadits ${b.u[0].no}–${b.u[b.u.length-1].no}`:'';
+      const r=b.u.length===1?`Hadits ${b.u[0].no}`:(b.u.length?`Hadits ${b.u[0].no}–${b.u[b.u.length-1].no}`:'');
       return `<li><a href="#b${b.bn}" data-key="b${b.bn}"><span class="uid">Bab ${b.bn}</span><span class="htxt"><span class="tar" lang="ar">${esc(b.ar)}</span>${b.id?`<span class="tid">${esc(b.id)}</span>`:''}</span><span class="uid">${r}</span></a></li>`;
     }).join('');
     h=`<article class="page"><p class="eyebrow">Kitab ${k.kn}</p><p class="ttl-ar" lang="ar">${esc(k.ar)}</p><h1 class="ttl">${esc(k.id)}</h1>`+
@@ -285,7 +285,6 @@ function render(i,push){
       pr('p-is','Fawaid &amp; Fikih Praktis',u.is)+
       (u.nt?part('p-nt','Miskonsepsi &amp; Pelurusannya',`<div class="notes prose">${u.nt}</div>`):'')+
       (stBody?part('p-st','Status &amp; Takhrij Hadits',stBody):'')+
-      (!u.tr&&!u.ex?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Saat ini tersedia matan Ibnu Hajar.</div></div>`:'')+
       `<p class="allhidden">Semua bagian sedang disembunyikan. Aktifkan salah satu pilihan "Tampilkan" di daftar isi.</p></article>`;
     crumb=isH?`<b>Bab ${b.bn}</b> · Hadits ${u.no}${u.title?' · '+esc(u.title):''}`:`<b>Muqaddimah Ibnu Hajar</b>`;
   }
