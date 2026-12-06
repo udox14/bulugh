@@ -324,10 +324,20 @@
   "w": "578–656 H",
   "ket": "Ahmad bin 'Umar al-Anshari al-Qurthubi al-Maliki, ahli hadits dan ushul fiqh asal Kordoba yang menetap di Iskandariyah; penulis kitab al-Mufhim lima Asykala min Talkhish Kitab Muslim dan guru dari mufassir terkenal Imam al-Qurthubi."
  },
+ "Abu al-'Aliyah": {
+  "ar": "أَبُو الْعَالِيَةِ الرِّيَاحِيُّ",
+  "w": "w. 93 H",
+  "ket": "Rufai' bin Mihran ar-Riyahi al-Bashri, tabi'in senior tsiqah yang masuk Islam dua tahun setelah wafatnya Nabi ﷺ; dikenal sebagai ahli qira'at dan mufasir terkemuka yang penjelasannya tentang makna shalawat Allah atas Nabi ﷺ dikutip oleh al-Bukhari."
+ },
  "Abu al-Haitsam": {
   "ar": "أَبُو الْهَيْثَمِ سُلَيْمَانُ بْنُ عَمْرٍو الْعَتْوَارِيُّ",
   "w": "w. sekitar 100 H",
   "ket": "Sulaiman bin 'Amr bin 'Abd al-'Atwari al-Laitsi al-Mishri, seorang tabi'in Mesir yang banyak meriwayatkan hadits dari sahabat Abu Sa'id al-Khudri radhiyallahu 'anhu; riwayat muridnya Darraj bin Sam'an darinya dinilai lemah oleh para kritikus hadits."
+ },
+ "Abu al-Hasan al-Asy'ari": {
+  "ar": "أَبُو الْحَسَنِ الْأَشْعَرِيُّ",
+  "w": "260–324 H",
+  "ket": "'Ali bin Isma'il al-Asy'ari al-Bashri, imam besar ahli kalam Ahlus Sunnah penulis al-Ibanah dan Maqalat al-Islamiyyin yang menjadi nisbah aliran teologi Asy'ariyah."
  },
  "Abu al-Hasan al-Lakhmi": {
   "ar": "أبو الحسن اللخمي",
@@ -788,6 +798,11 @@
   "ar": "أَبُو الْوَلِيدِ الْبَاجِيُّ",
   "w": "403–474 H",
   "ket": "Sulaiman bin Khalaf al-Baji al-Andalusi, imam besar madzhab Maliki di bidang hadits dan ushul fiqh; penulis al-Muntaqa Syarh al-Muwaththa' dan Ihkam al-Fushul."
+ },
+ "al-Baqillani": {
+  "ar": "الْقَاضِي أَبُو بَكْرٍ الْبَاقِلَّانِيُّ",
+  "w": "338–403 H",
+  "ket": "Al-Qadhi Abu Bakar Muhammad bin ath-Thayyib al-Baqillani, ulama besar madzhab Maliki, pakar ushul fiqh dan teologi Asy'ariyah penulis at-Taqrib wal-Irsyad dan I'jaz al-Qur'an."
  },
  "al-Bara' bin 'Azib": {
   "ar": "الْبَرَاءُ بْنُ عَازِبٍ",
@@ -2139,6 +2154,11 @@
   "w": "w. 199 H",
   "ket": "'Imran bin 'Uyainah bin Abi 'Imran al-Hilali al-Kufi, saudara kandung Imam Sufyan bin 'Uyainah. Dinilai jujur namun memiliki kelemahan pada hafalan sehingga para kritikus hadits tidak menerima riwayat yang hanya disendirikan olehnya."
  },
+ "'Imran bin Dawar al-Qaththan": {
+  "ar": "عِمْرَانُ بْنُ دَاوَرَ الْقَطَّانُ",
+  "w": "w. sekitar 150-an H",
+  "ket": "Abu al-'Awwam 'Imran bin Dawar al-Qaththan al-Bashri, perawi hadits asal Bashrah yang banyak meriwayatkan dari Qatadah. Para kritikus hadits berbeda penilaian terhadapnya: sebagian menilainya jujur (shaduq) namun memiliki kelemahan hafalan dan kecenderungan pemikiran Khawarij, sehingga banyak ahli hadits menilai riwayat yang disendirikannya (tafarrud) berstatus dha'if."
+ },
  "'Imran bin Hushain": {
   "ar": "عِمْرَانُ بْنُ حُصَيْنٍ",
   "w": "w. 52 H",
@@ -2524,6 +2544,11 @@
   "w": "33–110 H",
   "ket": "Abu Bakr Muhammad bin Sirin al-Bashri, tabi'in senior, imam hadits, dan faqih terkemuka di Bashrah yang dikenal sangat wara' dan teliti dalam meriwayatkan hadits."
  },
+ "Muhammad bin Tsabit": {
+  "ar": "مُحَمَّدُ بْنُ ثَابِتٍ",
+  "w": "w. abad 2 H",
+  "ket": "Perawi hadits dalam jalur sanad at-Tirmidzi dan Ibnu Majah untuk doa ilmu bermanfaat dari Abu Hurairah; dinilai majhul (tidak dikenal kredibilitasnya) oleh para ahli tahqiq hadits sehingga menjadi salah satu sebab kelemahan sanad riwayat tersebut."
+ },
  "Muhammad bin Wadhdhah": {
   "ar": "مُحَمَّدُ بْنُ وَضَّاحٍ الْقُرْطُبِيُّ",
   "w": "199–287 H",
@@ -2553,6 +2578,11 @@
   "ar": "مُقَاتِلُ بْنُ حَيَّانَ النَّبَطِيُّ",
   "w": "w. sekitar 150 H",
   "ket": "Ulama tafsir dan perawi hadits yang shalih serta tsiqah dari Khurasan (Balkh); riwayat tafsirnya kerap dikutip Ibnu Abi Hatim dan para mufasir klasik, dan berbeda dari Muqatil bin Sulaiman."
+ },
+ "Musa bin 'Ubaidah": {
+  "ar": "مُوسَى بْنُ عُبَيْدَةَ الرَّبَذِيُّ",
+  "w": "w. 153 H",
+  "ket": "Abu 'Abdil 'Aziz Musa bin 'Ubaidah bin Nasyith ar-Rabadzi al-Madani, ahli ibadah dan perawi hadits asal Madinah. Meskipun dikenal saleh dan jujur dalam pribadi, para imam ahli hadits seperti Imam Ahmad, Yahya bin Ma'in, dan an-Nasa'i sepakat menilai hafalannya lemah (dha'if) dalam periwayatan hadits."
  },
  "Musa bin 'Uqbah": {
   "ar": "مُوسَى بْنُ عُقْبَةَ الْأَسَدِيُّ",
@@ -3173,6 +3203,11 @@
   "ar": "أُسَامَةُ بْنُ زَيْدٍ",
   "w": "w. 54 H",
   "ket": "Abu Muhammad Usamah bin Zaid bin Haritsah al-Kalbi radhiyallahu 'anhuma, sahabat mulia bergelar Hibbu Rasulillah (kesayangan Rasulullah ﷺ) putra Zaid bin Haritsah. Ia pernah diutus kaum Quraisy memohonkan keringanan bagi wanita Makhzumiyyah yang mencuri, sehingga menjadi sebab teguran tegas Nabi ﷺ tentang haramnya syafaat dalam hudud."
+ },
+ "Usamah bin Zaid al-Laitsi": {
+  "ar": "أُسَامَةُ بْنُ زَيْدٍ اللَّيْثِيُّ الْمَدَنِيُّ",
+  "w": "w. 153 H",
+  "ket": "Abu Zaid Usamah bin Zaid al-Laitsi al-Madani, perawi hadits asal Madinah dari generasi tabi'it-tabi'in (berbeda dari sahabat mulia Usamah bin Zaid bin Haritsah). Para kritikus hadits menilainya jujur (shaduq) namun memiliki kelemahan pada hafalan sehingga riwayat yang disendirikan olehnya dinilai dha'if."
  },
  "'Utsman al-Batti": {
   "ar": "عُثْمَانُ بْنُ مُسْلِمٍ الْبَتِّيُّ",
